@@ -1,0 +1,140 @@
+{
+  "timestamp_utc": "2026-12-02T11:43:08.836602+00:00",
+  "model": "D:\\Project\\llm-experiments\\models\\Qwen3-Coder-Next-UD-IQ2_M.gguf",
+  "backend": "vulkan",
+  "vram_margin": 800,
+  "runs": {
+    "80b_base_q8": {
+      "status": "ok",
+      "avg_ttft_s": 10.159,
+      "avg_decode_tok_s": 37.19,
+      "peak_decode_tok_s": 40.41,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 19.09,
+          "total_s": 34.191,
+          "completion_tokens": 512,
+          "decode_tok_s": 33.9,
+          "output_preview": "Berikut refaktoring kode Go sesuai permintaan:\n\n- Tambahkan field `UpdatedAt int64` pada `OrderRecord`\n- Tambahkan konst"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 6.596,
+          "total_s": 16.668,
+          "completion_tokens": 407,
+          "decode_tok_s": 40.41,
+          "output_preview": "```json\n[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n  "
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 4.791,
+          "total_s": 18.528,
+          "completion_tokens": 512,
+          "decode_tok_s": 37.27,
+          "output_preview": "**Panduan Teknis: KV Cache Quantization & Speculative Decoding pada GPU 8 GB VRAM**\n\n**1. Prinsip Kerja**  \nKV Cache Qua"
+        }
+      ],
+      "vram_plan": "plan: weights+state+scratch 2042 MB (KV 102 MB for 8192 tokens, prefill 299 MB), expert slots 4334 MB, resident experts 4824/24576"
+    },
+    "80b_base_q4_fastcpu": {
+      "status": "ok",
+      "avg_ttft_s": 11.574,
+      "avg_decode_tok_s": 36.8,
+      "peak_decode_tok_s": 39.41,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 23.123,
+          "total_s": 38.052,
+          "completion_tokens": 512,
+          "decode_tok_s": 34.3,
+          "output_preview": "Berikut refaktor kode Go yang memenuhi semua permintaan:\n\n- `OrderRecord` ditambahkan field `UpdatedAt int64`\n- `MaxRetr"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 6.814,
+          "total_s": 17.142,
+          "completion_tokens": 407,
+          "decode_tok_s": 39.41,
+          "output_preview": "```json\n[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n  "
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 4.785,
+          "total_s": 18.738,
+          "completion_tokens": 512,
+          "decode_tok_s": 36.7,
+          "output_preview": "**KV Cache Quantization dan Speculative Decoding pada GPU 8 GB VRAM**  \n*(~350 kata)*\n\n---\n\n### **1. Prinsip Kerja**  \nK"
+        }
+      ],
+      "vram_plan": "plan: weights+state+scratch 1994 MB (KV 54 MB for 8192 tokens, prefill 299 MB), expert slots 4377 MB, resident experts 4872/24576"
+    },
+    "80b_ngram_q4_fastcpu": {
+      "status": "ok",
+      "avg_ttft_s": 10.601,
+      "avg_decode_tok_s": 38.31,
+      "peak_decode_tok_s": 40.86,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 19.953,
+          "total_s": 33.787,
+          "completion_tokens": 512,
+          "decode_tok_s": 37.01,
+          "output_preview": "Berikut refaktor kode Go yang memenuhi semua permintaan:\n\n- `OrderRecord` ditambahkan field `UpdatedAt int64`\n- `MaxRetr"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 6.797,
+          "total_s": 16.758,
+          "completion_tokens": 407,
+          "decode_tok_s": 40.86,
+          "output_preview": "```json\n[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n  "
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 5.053,
+          "total_s": 18.867,
+          "completion_tokens": 512,
+          "decode_tok_s": 37.07,
+          "output_preview": "**KV Cache Quantization dan Speculative Decoding pada GPU 8 GB VRAM**  \n*(~350 kata)*\n\n---\n\n### **1. Prinsip Kerja**  \nK"
+        }
+      ],
+      "vram_plan": "plan: weights+state+scratch 2361 MB (KV 54 MB for 8192 tokens, prefill 299 MB), expert slots 4011 MB, resident experts 4464/24576"
+    },
+    "80b_suffix_q4_fastcpu": {
+      "status": "ok",
+      "avg_ttft_s": 9.996,
+      "avg_decode_tok_s": 33.9,
+      "peak_decode_tok_s": 37.64,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 18.621,
+          "total_s": 32.224,
+          "completion_tokens": 512,
+          "decode_tok_s": 37.64,
+          "output_preview": "Berikut refaktor kode Go yang memenuhi semua permintaan:\n\n- `OrderRecord` ditambahkan field `UpdatedAt int64`\n- `MaxRetr"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 6.723,
+          "total_s": 19.336,
+          "completion_tokens": 407,
+          "decode_tok_s": 32.27,
+          "output_preview": "```json\n[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n  "
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 4.643,
+          "total_s": 20.748,
+          "completion_tokens": 512,
+          "decode_tok_s": 31.79,
+          "output_preview": "**KV Cache Quantization dan Speculative Decoding pada GPU 8 GB VRAM**  \n*(~350 kata)*\n\n---\n\n### **1. Prinsip Kerja**  \nK"
+        }
+      ],
+      "vram_plan": "plan: weights+state+scratch 2361 MB (KV 54 MB for 8192 tokens, prefill 299 MB), expert slots 4011 MB, resident experts 4464/24576"
+    }
+  }
+}

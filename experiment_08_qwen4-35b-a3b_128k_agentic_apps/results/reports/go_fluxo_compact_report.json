@@ -1,0 +1,175 @@
+{
+  "timestamp_utc": "2026-12-17T06:32:39.644545+00:00",
+  "framework": "github.com/leviantech/fluxo v0.4.0",
+  "backend_url": "http://127.0.0.1:8080",
+  "guardrail_mode": "block",
+  "guardrail_blocks": 0,
+  "passed_independent_verification": true,
+  "files_created": [
+    "README.md",
+    "app.go",
+    "app_test.go",
+    "go.mod",
+    "go.sum",
+    "main.go",
+    "store.go"
+  ],
+  "total_turns": 12,
+  "tool_counts": {
+    "write": 5,
+    "bash": 4,
+    "read": 1,
+    "edit": 1
+  },
+  "total_prompt_tokens": 63248,
+  "total_completion_tokens": 5477,
+  "total_llm_s": 118.58,
+  "avg_eff_tok_s": 46.19,
+  "wall_clock_s": 125.67,
+  "turns": [
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 1359,
+      "completion_tokens": 712,
+      "elapsed_s": 18.37,
+      "eff_tok_s": 38.76,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 2095,
+      "completion_tokens": 832,
+      "elapsed_s": 16.31,
+      "eff_tok_s": 51.01,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 3,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 2951,
+      "completion_tokens": 105,
+      "elapsed_s": 2.63,
+      "eff_tok_s": 39.94,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 4,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 3079,
+      "completion_tokens": 2128,
+      "elapsed_s": 40.46,
+      "eff_tok_s": 52.59,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 5,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5232,
+      "completion_tokens": 242,
+      "elapsed_s": 6.88,
+      "eff_tok_s": 35.19,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 6,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5497,
+      "completion_tokens": 41,
+      "elapsed_s": 1.59,
+      "eff_tok_s": 25.8,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 7,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5564,
+      "completion_tokens": 25,
+      "elapsed_s": 0.86,
+      "eff_tok_s": 28.97,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 8,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5628,
+      "completion_tokens": 30,
+      "elapsed_s": 1.02,
+      "eff_tok_s": 29.51,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 9,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5825,
+      "completion_tokens": 25,
+      "elapsed_s": 1.66,
+      "eff_tok_s": 15.03,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 10,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 7954,
+      "completion_tokens": 909,
+      "elapsed_s": 17.39,
+      "eff_tok_s": 52.28,
+      "tool_calls": [
+        "edit"
+      ]
+    },
+    {
+      "turn": 11,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 8880,
+      "completion_tokens": 30,
+      "elapsed_s": 0.75,
+      "eff_tok_s": 40.22,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 12,
+      "finish_reason": "stop",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 9184,
+      "completion_tokens": 398,
+      "elapsed_s": 10.67,
+      "eff_tok_s": 37.3,
+      "tool_calls": []
+    }
+  ],
+  "verify_returncode": 0,
+  "verify_output": "=== RUN   TestHealth\n--- PASS: TestHealth (0.00s)\n=== RUN   TestCreateTask_Valid\n--- PASS: TestCreateTask_Valid (0.00s)\n=== RUN   TestCreateTask_MissingTitle\n--- PASS: TestCreateTask_MissingTitle (0.00s)\n=== RUN   TestCreateTask_InvalidPriority\n--- PASS: TestCreateTask_InvalidPriority (0.00s)\n=== RUN   TestListTasks_All\n--- PASS: TestListTasks_All (0.00s)\n=== RUN   TestListTasks_FilterDone\n--- PASS: TestListTasks_FilterDone (0.00s)\n=== RUN   TestUpdateTask_Valid\n--- PASS: TestUpdateTask_Valid (0.00s)\n=== RUN   TestUpdateTask_NotFound\n--- PASS: TestUpdateTask_NotFound (0.00s)\n=== RUN   TestDeleteTask_Valid\n--- PASS: TestDeleteTask_Valid (0.00s)\n=== RUN   TestDeleteTask_NotFound\n--- PASS: TestDeleteTask_NotFound (0.00s)\nPASS\nok  \tfluxo-trial\t(cached)"
+}

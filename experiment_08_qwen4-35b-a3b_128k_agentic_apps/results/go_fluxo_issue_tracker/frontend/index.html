@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluxo — Issue Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- Sidebar -->
+  <aside id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 6v6l4 2"/>
+        </svg>
+        <span>Fluxo</span>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <label class="sidebar-label">API Key</label>
+      <select id="api-key-select">
+        <option value="dev-admin-key">Admin Key</option>
+        <option value="dev-user-key">User Key</option>
+      </select>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="section-header">
+        <label class="sidebar-label">Projects</label>
+        <button id="btn-new-project" class="btn-icon" title="New Project">+</button>
+      </div>
+      <ul id="project-list" class="project-list"></ul>
+    </div>
+
+    <div class="sidebar-section sidebar-footer">
+      <a href="/docs" target="_blank" class="sidebar-link">📖 API Docs</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main">
+    <!-- Top Header -->
+    <header id="top-header">
+      <div class="header-left">
+        <h1 id="project-title">Select a Project</h1>
+      </div>
+      <div class="header-right">
+        <div class="metric-pill" id="metric-requests">
+          <span class="metric-label">Requests</span>
+          <span class="metric-value" id="metric-requests-val">0</span>
+        </div>
+        <div class="metric-pill" id="metric-latency">
+          <span class="metric-label">Avg Latency</span>
+          <span class="metric-value" id="metric-latency-val">0ms</span>
+        </div>
+        <button id="btn-export" class="btn btn-sm" title="Export JSON">⬇ Export</button>
+      </div>
+    </header>
+
+    <!-- Tabs -->
+    <nav id="tabs">
+      <button class="tab active" data-tab="issues">Issues</button>
+      <button class="tab" data-tab="milestones">Milestones</button>
+      <button class="tab" data-tab="webhooks">Webhooks</button>
+      <button class="tab" data-tab="activity">Activity</button>
+    </nav>
+
+    <!-- Tab Panels -->
+    <div id="tab-panels">
+      <!-- Issues Panel -->
+      <section id="panel-issues" class="tab-panel active">
+        <div class="panel-toolbar">
+          <div class="filters">
+            <select id="filter-status">
+              <option value="">All Statuses</option>
+              <option value="open">Open</option>
+              <option value="in_progress">In Progress</option>
+              <option value="review">Review</option>
+              <option value="done">Done</option>
+            </select>
+            <select id="filter-priority">
+              <option value="">All Priorities</option>
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+              <option value="critical">Critical</option>
+            </select>
+            <input type="text" id="filter-search" placeholder="Search issues...">
+          </div>
+          <button id="btn-new-issue" class="btn btn-primary">+ New Issue</button>
+        </div>
+        <div id="issues-list" class="issues-list"></div>
+      </section>
+
+      <!-- Milestones Panel -->
+      <section id="panel-milestones" class="tab-panel">
+        <div class="panel-toolbar">
+          <div class="filters"></div>
+          <button id="btn-new-milestone" class="btn btn-primary">+ New Milestone</button>
+        </div>
+        <div id="milestones-list" class="milestones-list"></div>
+      </section>
+
+      <!-- Webhooks Panel -->
+      <section id="panel-webhooks" class="tab-panel">
+        <div class="panel-toolbar">
+          <div class="filters"></div>
+          <button id="btn-new-webhook" class="btn btn-primary">+ New Webhook</button>
+        </div>
+        <div id="webhooks-list" class="webhooks-list"></div>
+      </section>
+
+      <!-- Activity Panel -->
+      <section id="panel-activity" class="tab-panel">
+        <div id="activity-feed" class="activity-feed">
+          <div class="empty-state">Connecting to event stream...</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Issue Detail Drawer -->
+  <div id="issue-drawer" class="drawer hidden">
+    <div class="drawer-overlay"></div>
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <h2 id="drawer-title">Issue Detail</h2>
+        <button id="drawer-close" class="btn-icon">✕</button>
+      </div>
+      <div class="drawer-body">
+        <div id="drawer-issue-info"></div>
+        <div class="drawer-section">
+          <h3>Comments</h3>
+          <div id="drawer-comments" class="comments-list"></div>
+          <form id="comment-form" class="comment-form">
+            <textarea id="comment-body" placeholder="Write a comment..." rows="3" required></textarea>
+            <button type="submit" class="btn btn-primary btn-sm">Add Comment</button>
+          </form>
+        </div>
+      </div>
+      <div class="drawer-footer">
+        <button id="btn-delete-issue" class="btn btn-danger">Delete Issue</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: New Project -->
+  <div id="modal-project" class="modal hidden">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>New Project</h2>
+        <button class="btn-icon modal-close">✕</button>
+      </div>
+      <form id="form-project">
+        <div class="form-group">
+          <label for="proj-key">Key</label>
+          <input type="text" id="proj-key" placeholder="e.g. WEB" required maxlength="10" pattern="[A-Z]{2,10}">
+        </div>
+        <div class="form-group">
+          <label for="proj-name">Name</label>
+          <input type="text" id="proj-name" placeholder="Project name" required>
+        </div>
+        <div class="form-group">
+          <label for="proj-desc">Description</label>
+          <textarea id="proj-desc" placeholder="Optional description" rows="3"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: New Issue -->
+  <div id="modal-issue" class="modal hidden">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>New Issue</h2>
+        <button class="btn-icon modal-close">✕</button>
+      </div>
+      <form id="form-issue">
+        <div class="form-group">
+          <label for="issue-title">Title</label>
+          <input type="text" id="issue-title" placeholder="Issue title" required>
+        </div>
+        <div class="form-group">
+          <label for="issue-desc">Description</label>
+          <textarea id="issue-desc" placeholder="Describe the issue..." rows="4"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="issue-priority">Priority</label>
+            <select id="issue-priority" required>
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+              <option value="critical">Critical</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="issue-assignee">Assignee</label>
+            <input type="text" id="issue-assignee" placeholder="Assignee name">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="issue-milestone">Milestone</label>
+          <select id="issue-milestone">
+            <option value="">None</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Issue</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: New Milestone -->
+  <div id="modal-milestone" class="modal hidden">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>New Milestone</h2>
+        <button class="btn-icon modal-close">✕</button>
+      </div>
+      <form id="form-milestone">
+        <div class="form-group">
+          <label for="milestone-title">Title</label>
+          <input type="text" id="milestone-title" placeholder="Milestone title" required>
+        </div>
+        <div class="form-group">
+          <label for="milestone-due">Due Date</label>
+          <input type="date" id="milestone-due">
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Milestone</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: New Webhook -->
+  <div id="modal-webhook" class="modal hidden">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>New Webhook</h2>
+        <button class="btn-icon modal-close">✕</button>
+      </div>
+      <form id="form-webhook">
+        <div class="form-group">
+          <label for="webhook-url">URL</label>
+          <input type="url" id="webhook-url" placeholder="https://example.com/hook" required>
+        </div>
+        <div class="form-group">
+          <label for="webhook-secret">Secret</label>
+          <input type="text" id="webhook-secret" placeholder="HMAC secret" required>
+        </div>
+        <div class="form-group">
+          <label for="webhook-events">Events (comma-separated)</label>
+          <input type="text" id="webhook-events" placeholder="issue.created,issue.updated" required>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Webhook</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

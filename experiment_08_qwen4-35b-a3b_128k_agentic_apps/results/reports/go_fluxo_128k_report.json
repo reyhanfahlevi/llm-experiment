@@ -1,0 +1,374 @@
+{
+  "timestamp_utc": "2026-12-17T06:40:37.803687+00:00",
+  "framework": "github.com/leviantech/fluxo v0.4.0",
+  "backend_url": "http://127.0.0.1:8080",
+  "guardrail_mode": "block",
+  "guardrail_blocks": 0,
+  "passed_independent_verification": true,
+  "files_created": [
+    "app.go",
+    "fluxo-trial.exe",
+    "go.mod",
+    "go.sum",
+    "handlers_comments.go",
+    "handlers_events.go",
+    "handlers_issues.go",
+    "handlers_projects.go",
+    "main.go",
+    "middleware.go",
+    "models.go",
+    "store.go",
+    "store_test.go"
+  ],
+  "total_turns": 28,
+  "tool_counts": {
+    "write": 17,
+    "read": 1,
+    "bash": 10
+  },
+  "total_prompt_tokens": 323509,
+  "total_completion_tokens": 15402,
+  "total_llm_s": 285.19,
+  "avg_eff_tok_s": 54.01,
+  "wall_clock_s": 294.23,
+  "turns": [
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 1974,
+      "completion_tokens": 1542,
+      "elapsed_s": 38.24,
+      "eff_tok_s": 40.33,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 3540,
+      "completion_tokens": 2340,
+      "elapsed_s": 41.92,
+      "eff_tok_s": 55.81,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 3,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5904,
+      "completion_tokens": 252,
+      "elapsed_s": 5.3,
+      "eff_tok_s": 47.57,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 4,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 6179,
+      "completion_tokens": 787,
+      "elapsed_s": 14.14,
+      "eff_tok_s": 55.67,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 5,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 6991,
+      "completion_tokens": 1006,
+      "elapsed_s": 16.58,
+      "eff_tok_s": 60.67,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 6,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 8022,
+      "completion_tokens": 332,
+      "elapsed_s": 5.99,
+      "eff_tok_s": 55.41,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 7,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 8379,
+      "completion_tokens": 388,
+      "elapsed_s": 7.41,
+      "eff_tok_s": 52.36,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 8,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 8792,
+      "completion_tokens": 175,
+      "elapsed_s": 3.33,
+      "eff_tok_s": 52.56,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 9,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 8990,
+      "completion_tokens": 60,
+      "elapsed_s": 1.35,
+      "eff_tok_s": 44.51,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 10,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 9072,
+      "completion_tokens": 38,
+      "elapsed_s": 1.24,
+      "eff_tok_s": 30.7,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 11,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 9727,
+      "completion_tokens": 2408,
+      "elapsed_s": 35.56,
+      "eff_tok_s": 67.72,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 12,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12159,
+      "completion_tokens": 59,
+      "elapsed_s": 1.93,
+      "eff_tok_s": 30.59,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 13,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12244,
+      "completion_tokens": 27,
+      "elapsed_s": 0.93,
+      "eff_tok_s": 29.09,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 14,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12310,
+      "completion_tokens": 37,
+      "elapsed_s": 1.23,
+      "eff_tok_s": 30.08,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 15,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12388,
+      "completion_tokens": 32,
+      "elapsed_s": 1.09,
+      "eff_tok_s": 29.45,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 16,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12619,
+      "completion_tokens": 39,
+      "elapsed_s": 1.99,
+      "eff_tok_s": 19.59,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 17,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 13437,
+      "completion_tokens": 40,
+      "elapsed_s": 3.64,
+      "eff_tok_s": 10.99,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 18,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 13730,
+      "completion_tokens": 40,
+      "elapsed_s": 2.0,
+      "eff_tok_s": 20.04,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 19,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 13867,
+      "completion_tokens": 42,
+      "elapsed_s": 1.53,
+      "eff_tok_s": 27.48,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 20,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 14088,
+      "completion_tokens": 42,
+      "elapsed_s": 1.88,
+      "eff_tok_s": 22.38,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 21,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 14180,
+      "completion_tokens": 344,
+      "elapsed_s": 6.66,
+      "eff_tok_s": 51.63,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 22,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 14547,
+      "completion_tokens": 786,
+      "elapsed_s": 11.3,
+      "eff_tok_s": 69.57,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 23,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 15358,
+      "completion_tokens": 1004,
+      "elapsed_s": 14.05,
+      "eff_tok_s": 71.44,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 24,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16387,
+      "completion_tokens": 336,
+      "elapsed_s": 5.15,
+      "eff_tok_s": 65.19,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 25,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16748,
+      "completion_tokens": 371,
+      "elapsed_s": 5.89,
+      "eff_tok_s": 62.94,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 26,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17144,
+      "completion_tokens": 175,
+      "elapsed_s": 2.77,
+      "eff_tok_s": 63.07,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 27,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17342,
+      "completion_tokens": 32,
+      "elapsed_s": 0.83,
+      "eff_tok_s": 38.49,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 28,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17391,
+      "completion_tokens": 2668,
+      "elapsed_s": 51.26,
+      "eff_tok_s": 52.05,
+      "tool_calls": [
+        "write"
+      ]
+    }
+  ],
+  "verify_returncode": 0,
+  "verify_output": "=== RUN   TestStore_ProjectCRUD\n--- PASS: TestStore_ProjectCRUD (0.00s)\n=== RUN   TestStore_IssueCRUD\n--- PASS: TestStore_IssueCRUD (0.00s)\n=== RUN   TestStore_IssueFiltering\n--- PASS: TestStore_IssueFiltering (0.00s)\n=== RUN   TestStore_Pagination\n--- PASS: TestStore_Pagination (0.00s)\n=== RUN   TestStore_Stats\n--- PASS: TestStore_Stats (0.00s)\n=== RUN   TestStore_Comments\n--- PASS: TestStore_Comments (0.00s)\n=== RUN   TestStore_Concurrency\n--- PASS: TestStore_Concurrency (0.00s)\n=== RUN   TestStore_PubSub\n--- PASS: TestStore_PubSub (0.00s)\nPASS\nok  \tfluxo-trial\t1.221s"
+}

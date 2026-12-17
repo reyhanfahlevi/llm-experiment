@@ -1,0 +1,210 @@
+{
+  "timestamp_utc": "2026-12-17T07:21:30.414402+00:00",
+  "pure_qwen4_autonomous": true,
+  "passed_verification": false,
+  "total_turns": 16,
+  "tool_counts": {
+    "bash": 8,
+    "read": 7,
+    "edit": 1
+  },
+  "total_prompt_tokens": 150193,
+  "total_completion_tokens": 602,
+  "wall_clock_s": 90.53,
+  "turns": [
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 545,
+      "completion_tokens": 34,
+      "elapsed_s": 1.99,
+      "eff_tok_s": 17.11,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 645,
+      "completion_tokens": 26,
+      "elapsed_s": 1.25,
+      "eff_tok_s": 20.77,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 3,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 1468,
+      "completion_tokens": 151,
+      "elapsed_s": 4.31,
+      "eff_tok_s": 35.04,
+      "tool_calls": [
+        "edit"
+      ]
+    },
+    {
+      "turn": 4,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 1637,
+      "completion_tokens": 34,
+      "elapsed_s": 0.69,
+      "eff_tok_s": 48.96,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 5,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 2563,
+      "completion_tokens": 28,
+      "elapsed_s": 3.53,
+      "eff_tok_s": 7.93,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 6,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 10080,
+      "completion_tokens": 40,
+      "elapsed_s": 17.86,
+      "eff_tok_s": 2.24,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 7,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 10199,
+      "completion_tokens": 35,
+      "elapsed_s": 1.54,
+      "eff_tok_s": 22.71,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 8,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 10310,
+      "completion_tokens": 34,
+      "elapsed_s": 1.3,
+      "eff_tok_s": 26.07,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 9,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12305,
+      "completion_tokens": 27,
+      "elapsed_s": 3.14,
+      "eff_tok_s": 8.6,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 10,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12371,
+      "completion_tokens": 27,
+      "elapsed_s": 1.02,
+      "eff_tok_s": 26.48,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 11,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 12914,
+      "completion_tokens": 24,
+      "elapsed_s": 1.98,
+      "eff_tok_s": 12.13,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 12,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 13172,
+      "completion_tokens": 25,
+      "elapsed_s": 1.62,
+      "eff_tok_s": 15.45,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 13,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 13984,
+      "completion_tokens": 24,
+      "elapsed_s": 2.11,
+      "eff_tok_s": 11.4,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 14,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 15052,
+      "completion_tokens": 24,
+      "elapsed_s": 2.47,
+      "eff_tok_s": 9.7,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 15,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 15276,
+      "completion_tokens": 24,
+      "elapsed_s": 1.52,
+      "eff_tok_s": 15.82,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 16,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17672,
+      "completion_tokens": 45,
+      "elapsed_s": 7.33,
+      "eff_tok_s": 6.14,
+      "tool_calls": [
+        "bash"
+      ]
+    }
+  ],
+  "verify_returncode": 1,
+  "verify_output": "=== RUN   TestQA01_HealthEndpoint\n--- PASS: TestQA01_HealthEndpoint (0.00s)\n=== RUN   TestQA01_SwaggerDocs\n--- PASS: TestQA01_SwaggerDocs (0.00s)\n=== RUN   TestQA02_MissingAPIKey\n    qa_e2e_test.go:110: expected 401 without API key, got 200\n--- FAIL: TestQA02_MissingAPIKey (0.00s)\n=== RUN   TestQA02_WrongAPIKey\n    qa_e2e_test.go:119: expected 401 with wrong API key, got 200\n--- FAIL: TestQA02_WrongAPIKey (0.00s)\n=== RUN   TestQA02_MemberCannotDeleteProject\n    qa_e2e_test.go:148: expected 200 for admin deleting project, got 403\n--- FAIL: TestQA02_MemberCannotDeleteProject (0.00s)\n=== RUN   TestQA02_MemberCannotCreateWebhook\n    qa_e2e_test.go:185: expected 200 for admin creating webhook, got 403\n--- FAIL: TestQA02_MemberCannotCreateWebhook (0.00s)\n=== RUN   TestQA03_FullLifecycle\n    qa_e2e_test.go:380: export CSV: 400 {\"status\":400,\"message\":\"CSV format not supported in this endpoint\"}\n--- FAIL: TestQA03_FullLifecycle (0.00s)\n=== RUN   TestQA04_MalformedJSON\n--- PASS: TestQA04_MalformedJSON (0.00s)\n=== RUN   TestQA04_EmptyTitle\n--- PASS: TestQA04_EmptyTitle (0.00s)\n=== RUN   TestQA04_InvalidPriority\n--- PASS: TestQA04_InvalidPriority (0.00s)\n=== RUN   TestQA04_DuplicateProjectKey\n--- PASS: TestQA04_DuplicateProjectKey (0.00s)\n=== RUN   TestQA04_NonExistentIDs\n--- PASS: TestQA04_NonExistentIDs (0.00s)\n=== RUN   TestQA04_MissingRequiredFields\n--- PASS: TestQA04_MissingRequiredFields (0.00s)\n=== RUN   TestQA05_SSEStreaming\n--- PASS: TestQA05_SSEStreaming (30.30s)\n=== RUN   TestQA06_ConcurrentLoad\n--- PASS: TestQA06_ConcurrentLoad (0.01s)\n=== RUN   TestStore_ProjectCRUD\n--- PASS: TestStore_ProjectCRUD (0.00s)\n=== RUN   TestStore_IssueCRUD\n--- PASS: TestStore_IssueCRUD (0.00s)\n=== RUN   TestStore_IssueFiltering\n--- PASS: TestStore_IssueFiltering (0.00s)\n=== RUN   TestStore_Pagination\n--- PASS: TestStore_Pagination (0.00s)\n=== RUN   TestStore_Stats\n--- PASS: TestStore_Stats (0.00s)\n=== RUN   TestStore_Comments\n--- PASS: TestStore_Comments (0.00s)\n=== RUN   TestStore_Concurrency\n--- PASS: TestStore_Concurrency (0.00s)\n=== RUN   TestStore_PubSub\n--- PASS: TestStore_PubSub (0.00s)\n=== RUN   TestStore_Milestones\n--- PASS: TestStore_Milestones (0.00s)\n=== RUN   TestStore_Webhooks\n--- PASS: TestStore_Webhooks (0.00s)\nFAIL\nFAIL\tfluxo-trial\t30.532s\nFAIL"
+}

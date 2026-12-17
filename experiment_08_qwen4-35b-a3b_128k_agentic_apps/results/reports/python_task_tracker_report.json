@@ -1,0 +1,197 @@
+{
+  "timestamp_utc": "2026-12-17T06:09:51.302102+00:00",
+  "model_path": "D:\\Project\\llm-experiments\\models\\Qwen4-35B-A3B-UD-IQ4_XS\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+  "backend": "cuda",
+  "guardrail_mode": "block",
+  "guardrail_blocks": 0,
+  "passed_independent_verification": true,
+  "files_created": [
+    "README.md",
+    "__pycache__\\app.cpython-312.pyc",
+    "__pycache__\\test_app.cpython-312.pyc",
+    "app.py",
+    "test_app.py"
+  ],
+  "total_turns": 14,
+  "tool_counts": {
+    "write": 4,
+    "bash": 10
+  },
+  "total_prompt_tokens": 83846,
+  "total_completion_tokens": 7500,
+  "total_llm_s": 172.3,
+  "avg_eff_tok_s": 43.53,
+  "wall_clock_s": 173.58,
+  "turns": [
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 891,
+      "completion_tokens": 2220,
+      "elapsed_s": 77.04,
+      "eff_tok_s": 28.82,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 3135,
+      "completion_tokens": 1993,
+      "elapsed_s": 33.6,
+      "eff_tok_s": 59.32,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 3,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5153,
+      "completion_tokens": 699,
+      "elapsed_s": 14.3,
+      "eff_tok_s": 48.88,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 4,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5876,
+      "completion_tokens": 68,
+      "elapsed_s": 1.68,
+      "eff_tok_s": 40.59,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 5,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 5970,
+      "completion_tokens": 32,
+      "elapsed_s": 1.02,
+      "eff_tok_s": 31.29,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 6,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 6041,
+      "completion_tokens": 44,
+      "elapsed_s": 1.29,
+      "eff_tok_s": 34.1,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 7,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 6141,
+      "completion_tokens": 28,
+      "elapsed_s": 1.19,
+      "eff_tok_s": 23.53,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 8,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 6195,
+      "completion_tokens": 31,
+      "elapsed_s": 0.83,
+      "eff_tok_s": 37.24,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 9,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 6252,
+      "completion_tokens": 46,
+      "elapsed_s": 0.98,
+      "eff_tok_s": 46.72,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 10,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 7272,
+      "completion_tokens": 49,
+      "elapsed_s": 3.5,
+      "eff_tok_s": 13.99,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 11,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 7347,
+      "completion_tokens": 48,
+      "elapsed_s": 1.2,
+      "eff_tok_s": 40.08,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 12,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 7428,
+      "completion_tokens": 31,
+      "elapsed_s": 0.89,
+      "eff_tok_s": 34.96,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 13,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 7613,
+      "completion_tokens": 67,
+      "elapsed_s": 2.0,
+      "eff_tok_s": 33.54,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 14,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 8532,
+      "completion_tokens": 2144,
+      "elapsed_s": 32.78,
+      "eff_tok_s": 65.4,
+      "tool_calls": [
+        "write"
+      ]
+    }
+  ],
+  "verify_returncode": 0,
+  "verify_output": "test_create_task (test_app.TaskAPITestCase.test_create_task) ... ok\ntest_create_task_default_priority (test_app.TaskAPITestCase.test_create_task_default_priority) ... ok\ntest_create_task_empty_title (test_app.TaskAPITestCase.test_create_task_empty_title) ... ok\ntest_create_task_invalid_json (test_app.TaskAPITestCase.test_create_task_invalid_json) ... ok\ntest_create_task_invalid_priority (test_app.TaskAPITestCase.test_create_task_invalid_priority) ... ok\ntest_create_task_missing_title (test_app.TaskAPITestCase.test_create_task_missing_title) ... ok\ntest_delete_task (test_app.TaskAPITestCase.test_delete_task) ... ok\ntest_delete_task_not_found (test_app.TaskAPITestCase.test_delete_task_not_found) ... ok\ntest_filter_done_false (test_app.TaskAPITestCase.test_filter_done_false) ... ok\ntest_filter_done_true (test_app.TaskAPITestCase.test_filter_done_true) ... ok\ntest_health (test_app.TaskAPITestCase.test_health) ... ok\ntest_list_tasks (test_app.TaskAPITestCase.test_list_tasks) ... ok\ntest_patch_task_done (test_app.TaskAPITestCase.test_patch_task_done) ... ok\ntest_patch_task_not_found (test_app.TaskAPITestCase.test_patch_task_not_found) ... ok\ntest_patch_task_priority (test_app.TaskAPITestCase.test_patch_task_priority) ... ok\ntest_patch_task_title (test_app.TaskAPITestCase.test_patch_task_title) ... ok\ntest_unknown_route (test_app.TaskAPITestCase.test_unknown_route) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 0.120s\n\nOK"
+}

@@ -1,0 +1,100 @@
+{
+  "timestamp_utc": "2026-12-02T10:00:32.148134+00:00",
+  "model": "D:\\Project\\llm-experiments\\models\\Qwen3.5-9B-IQ4_XS.gguf",
+  "mmproj": "D:\\Project\\llm-experiments\\models\\vlm\\Qwen3.5-9B-mmproj-F16.gguf",
+  "vram_before_mb": 1203,
+  "vram_loaded_mb": 7193,
+  "score": "4/4",
+  "avg_ttft_s": 0.842,
+  "avg_decode_tok_s": 42.01,
+  "results": [
+    {
+      "id": "vlm-01-invoice",
+      "passed": true,
+      "missing": [],
+      "ttft_s": 1.361,
+      "total_s": 2.589,
+      "prompt_tokens": 617,
+      "completion_tokens": 52,
+      "decode_tok_s": 42.33,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 617,
+        "prompt_ms": 1326.959,
+        "prompt_per_token_ms": 2.1506628849270664,
+        "prompt_per_second": 464.97291928386636,
+        "predicted_n": 52,
+        "predicted_ms": 1230.826,
+        "predicted_per_token_ms": 24.133843137254903,
+        "predicted_per_second": 41.43558878346736
+      },
+      "output": "{\n  \"invoice_no\": \"INV-2026-409\",\n  \"vendor\": \"PT NUSANTARA CLOUD\",\n  \"grand_total_idr\": 2886000\n}"
+    },
+    {
+      "id": "vlm-02-grafana",
+      "passed": true,
+      "missing": [],
+      "ttft_s": 0.686,
+      "total_s": 2.448,
+      "prompt_tokens": 661,
+      "completion_tokens": 74,
+      "decode_tok_s": 42.0,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 661,
+        "prompt_ms": 608.349,
+        "prompt_per_token_ms": 0.9203464447806354,
+        "prompt_per_second": 1086.547360150177,
+        "predicted_n": 74,
+        "predicted_ms": 1761.789,
+        "predicted_per_token_ms": 24.134095890410958,
+        "predicted_per_second": 41.43515483409194
+      },
+      "output": "Berikut analisis singkat dari screenshot Grafana tersebut:\n\n*   **Nama Worker:** `worker-api-03`\n*   **Persentase Peak CPU Load:** 94%\n*   **Jam Puncak Spike:** 14:20 WIB\n*   **Angka HTTP 5xx Rate:** 12.4%"
+    },
+    {
+      "id": "vlm-03-arch",
+      "passed": true,
+      "missing": [],
+      "ttft_s": 0.647,
+      "total_s": 9.871,
+      "prompt_tokens": 624,
+      "completion_tokens": 384,
+      "decode_tok_s": 41.63,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 624,
+        "prompt_ms": 569.607,
+        "prompt_per_token_ms": 0.9128317307692307,
+        "prompt_per_second": 1095.4921551174757,
+        "predicted_n": 384,
+        "predicted_ms": 9223.685,
+        "predicted_per_token_ms": 24.082728459530024,
+        "predicted_per_second": 41.52353424905556
+      },
+      "output": "Berikut adalah penjelasan alur arsitektur diagram **Local LLM Router (Target Phase 4)** dalam 3 poin sesuai permintaan Anda:\n\n---\n\n### 1. **Komponen Router Utama: Rust Axum Router**\n- Komponen inti sistem adalah **Rust Axum Router**, yang berfungsi sebagai *gateway* atau *dispatcher* untuk semua permintaan dari **Client App** (melalui HTTP / OpenAI API).\n- Router ini dilengkapi dengan **Classifier + Policy**, artinya ia tidak hanya meneruskan permintaan, tetapi juga melakukan klasifikasi awal terhadap input (misalnya: kompleksitas, jenis tugas, panjang prompt) dan menerapkan kebijakan routing berdasarkan hasil klasifikasi tersebut.\n- Dari sini, permintaan akan dialihkan ke salah satu dari dua jalur utama: **Fast Path** atau **Heavy Path**, tergantung pada karakteristik permintaan.\n\n---\n\n### 2. **Dua Model pada Fast Path vs Heavy Path**\n- **Fast Path**: Menggunakan model **Qwen3.5-9B** yang dijalankan via **llama-server CUDA** dengan performa **48 tok/s**. Jalur ini dirancang untuk permintaan ringan/cepat — misalnya, tugas sederhana, respons cepat, atau input pendek.\n- **Heavy Path**: Menggunakan model lebih besar dan kompleks, yaitu **Qwen3.6-35B-A3B**, yang dijalankan via **RustingStrata Vulkan (ngram)**. Jalur ini ditujukan untuk tugas berat, seperti analisis mendalam, generasi panjang, atau input kompleks yang membutuhkan kapasitas model lebih besar.\n- Pemilihan jalur dilakukan oleh **Rust Axum Router** berdasarkan hasil klasifikasi dan kebijakan yang diterapkan — misalnya, jika input dianggap “ringan”, langsung ke Fast Path; jika “berat”, dialihkan ke Heavy Path.\n\n---\n\n### 3. **Komponen Cache-nya: Semantic Cache (ORT)**\n- Sebelum atau selama proses"
+    },
+    {
+      "id": "vlm-04-rust-err",
+      "passed": true,
+      "missing": [],
+      "ttft_s": 0.672,
+      "total_s": 9.797,
+      "prompt_tokens": 543,
+      "completion_tokens": 384,
+      "decode_tok_s": 42.08,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 543,
+        "prompt_ms": 579.783,
+        "prompt_per_token_ms": 1.0677403314917127,
+        "prompt_per_second": 936.5572981615535,
+        "predicted_n": 384,
+        "predicted_ms": 9124.904,
+        "predicted_per_token_ms": 23.824814621409924,
+        "predicted_per_second": 41.97304431915119
+      },
+      "output": "Berdasarkan screenshot terminal Rust yang Anda berikan, berikut adalah analisis lengkapnya:\n\n---\n\n### 🔴 **Kode Error:**\n```\nerror[E0382]: borrow of moved value: `payload`\n```\n\nIni berarti Anda mencoba meminjam (`borrow`) nilai `payload` setelah nilai tersebut sudah dipindahkan (`moved`) ke fungsi lain.\n\n---\n\n### 📁 **File dan Nomor Baris yang Error:**\n- **File:** `src\\router.rs`\n- **Baris:** `14:24` → artinya baris ke-14, kolom ke-24 (di mana `&payload` digunakan)\n\n---\n\n### 🧩 **Variabel yang Ter-Move:**\n- **Nama variabel:** `payload`\n- **Dipindahkan di baris 12:**  \n  ```rust\n  send_request(payload);\n  ```\n  Fungsi `send_request` menerima `payload` secara nilai (bukan referensi), sehingga kepemilikan `payload` berpindah ke dalam fungsi tersebut.\n\n---\n\n### ⚠️ **Saran Perbaikan dari Compiler:**\n```\nhelp: consider cloning the value if performance allows: payload.clone()\n```\n\nCompiler menyarankan untuk membuat salinan (`clone`) dari `payload` sebelum dipindahkan, agar versi aslinya tetap tersedia untuk dipinjam di baris berikutnya.\n\n---\n\n### ✅ **Solusi yang Direkomendasikan:**\n\nUbah baris 10 menjadi:\n```rust\nlet payload = body.prompt.clone();\n```\n\nDan ubah baris 12 menjadi:\n```rust\nsend_request(payload.clone());\n```\n\nAtau jika `send_request` bisa menerima referensi, ubah signatur fungsinya menjadi:\n```rust\nfn send_request(payload: &str) { ... }\n```\nlalu"
+    }
+  ]
+}

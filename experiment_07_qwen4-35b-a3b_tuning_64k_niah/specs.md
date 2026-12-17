@@ -1,0 +1,10 @@
+# Experiment 07 — `Qwen4-35B-A3B` Tuning, `lm-eval`, & 64K CUDA NIAH (`q4` vs `q8`)
+
+- **Model**: `Qwen4-35B-A3B-UD-IQ4_XS` (`29.83 GiB`, 2-part split) + `mtp-Qwen4-35B-A3B-Q4_K_M.gguf` (`1.20 GiB`)
+- **Engine**: `RustingStrata v1.7.0` (CUDA `sm_89` NVRTC 12.9 + Vulkan) & `llama.cpp b12973`
+- **Objective**: Tune MTP (`mtp=2`), 41-layer domain expert profiles, Anti-Loop sampling, EleutherAI `lm-eval` (`gsm8k`, `ifeval`), and 64K NIAH (`47,298` prompt tokens) comparing `kv=q4` vs `kv=q8`.
+
+## Key Findings
+- **Daily Driver (`64K`, CUDA, `mtp=2`, `-AntiLoop`)**: **67.8–74.1 tok/s** avg, **87.4 tok/s** peak across 607 real agentic coding requests (`93.9%–99.7%` spec accept rate).
+- **EleutherAI `lm-eval` (`think=off`)**: `gsm8k` **90.0%** (27/30), `ifeval` **84.44%** `inst_level` / **76.67%** `prompt_level`.
+- **NIAH 64K (`47,298` prompt tokens)**: Both `q4` and `q8` scored **4 / 4 (100% recall)**; `kv=q8` was **+46.8% faster decode** (`32.99` vs `22.47 tok/s`) and **2.26x faster TTFT** (`56.18s` vs `127.26s`).

@@ -1,0 +1,154 @@
+{
+  "timestamp_utc": "2026-12-02T09:27:28.167479+00:00",
+  "model": "D:\\Project\\llm-experiments\\models\\Qwen3.5-9B-IQ4_XS.gguf",
+  "runs": {
+    "llama-cuda": {
+      "unconstrained": {
+        "raw_json_pass": "0/3",
+        "schema_pass": "0/3",
+        "items": [
+          {
+            "id": "torture-01-deployment",
+            "status": 200,
+            "elapsed_s": 6.747,
+            "completion_tokens": 314,
+            "raw_json_valid": false,
+            "schema_valid": false,
+            "schema_error": "Expecting value: line 1 column 1 (char 0)",
+            "output_preview": "Risiko utama dalam deployment layanan `checkout-api` ke lingkungan produksi adalah potensi gangguan pada transaksi pengguna jika terjadi ketidakcocokan antara versi lama dan baru, terutama saat strategi canary diterapkan dengan persentase trafik yang signifikan. Meskipun ada mekanisme rollback otoma"
+          },
+          {
+            "id": "torture-02-gpu-telemetry",
+            "status": 200,
+            "elapsed_s": 7.558,
+            "completion_tokens": 352,
+            "raw_json_valid": false,
+            "schema_valid": false,
+            "schema_error": "Expecting value: line 1 column 1 (char 0)",
+            "output_preview": "Node `pc-lab-01` saat ini berada dalam kondisi sehat secara keseluruhan, namun memerlukan perhatian segera terkait manajemen memori video. Sistem ini dilengkapi dengan GPU NVIDIA RTX 4060 dan RAM DDR5-6200 yang beroperasi pada suhu aman sebesar 68°C. Meskipun status operasionalnya tercatat sebagai `"
+          },
+          {
+            "id": "torture-03-budget",
+            "status": 200,
+            "elapsed_s": 8.126,
+            "completion_tokens": 382,
+            "raw_json_valid": false,
+            "schema_valid": false,
+            "schema_error": "Expecting value: line 1 column 1 (char 0)",
+            "output_preview": "Analisis biaya untuk kuartal keempat (Q4) menunjukkan bahwa tim infrastruktur telah mengalokasikan dana secara strategis untuk meningkatkan ketahanan dan kapasitas komputasi on-premise. Pengadaan dua node bare-metal dengan harga satuan Rp 18.500.000 dan satu unit UPS dengan harga Rp 4.200.000 merupa"
+          }
+        ]
+      },
+      "constrained": {
+        "raw_json_pass": "3/3",
+        "schema_pass": "3/3",
+        "items": [
+          {
+            "id": "torture-01-deployment",
+            "status": 200,
+            "elapsed_s": 1.559,
+            "completion_tokens": 65,
+            "raw_json_valid": true,
+            "schema_valid": true,
+            "schema_error": null,
+            "output_preview": "{\n  \"service\": \"checkout-api\",\n  \"version\": \"v4.12.0\",\n  \"cluster\": \"prod-jkt\",\n  \"strategy\": \"canary\",\n  \"canary_percent\": 15,\n  \"auto_rollback\": true\n}"
+          },
+          {
+            "id": "torture-02-gpu-telemetry",
+            "status": 200,
+            "elapsed_s": 3.205,
+            "completion_tokens": 138,
+            "raw_json_valid": true,
+            "schema_valid": true,
+            "schema_error": null,
+            "output_preview": "{\n  \"host\": \"pc-lab-01\",\n  \"gpu\": {\n    \"model\": \"RTX 4060\",\n    \"vram_used_mib\": 7120,\n    \"vram_total_mib\": 8188,\n    \"temp_c\": 68\n  },\n  \"ram_used_mib\": 21400,\n  \"status\": \"healthy\",\n  \"warnings\": [\n    \"vram_margin_tight\"\n  ]\n}"
+          },
+          {
+            "id": "torture-03-budget",
+            "status": 200,
+            "elapsed_s": 2.803,
+            "completion_tokens": 125,
+            "raw_json_valid": true,
+            "schema_valid": true,
+            "schema_error": null,
+            "output_preview": "{\n  \"quarter\": \"Q4\",\n  \"currency\": \"IDR\",\n  \"status\": \"approved\",\n  \"items\": [\n    {\n      \"name\": \"Bare-metal Node\",\n      \"qty\": 2,\n      \"unit_cost\": 18500000\n    },\n    {\n      \"name\": \"UPS\",\n      \"qty\": 1,\n      \"unit_cost\": 4200000\n    }\n  ],\n  \"approver\": \"CTO\"\n}"
+          }
+        ]
+      }
+    },
+    "rustingstrata-vulkan": {
+      "unconstrained": {
+        "raw_json_pass": "0/3",
+        "schema_pass": "0/3",
+        "items": [
+          {
+            "id": "torture-01-deployment",
+            "status": 200,
+            "elapsed_s": 9.307,
+            "completion_tokens": 273,
+            "raw_json_valid": false,
+            "schema_valid": false,
+            "schema_error": "Expecting value: line 1 column 1 (char 0)",
+            "output_preview": "Risiko utama dalam deployment layanan `checkout-api` ke lingkungan produksi adalah potensi gangguan pada transaksi pengguna jika terjadi ketidakcocokan antara versi lama dan baru selama fase canary. Meskipun strategi canary dengan trafik 15% dan rollback otomatis dirancang untuk memitigasi dampak, a"
+          },
+          {
+            "id": "torture-02-gpu-telemetry",
+            "status": 200,
+            "elapsed_s": 8.31,
+            "completion_tokens": 354,
+            "raw_json_valid": false,
+            "schema_valid": false,
+            "schema_error": "Expecting value: line 1 column 1 (char 0)",
+            "output_preview": "Node `pc-lab-01` saat ini berada dalam kondisi sehat secara keseluruhan, namun memerlukan perhatian segera terkait manajemen memori video. Sistem ini dilengkapi dengan GPU NVIDIA RTX 4060 dan RAM DDR5-6200 yang beroperasi pada suhu aman sebesar 68°C. Meskipun status operasionalnya tercatat sebagai `"
+          },
+          {
+            "id": "torture-03-budget",
+            "status": 200,
+            "elapsed_s": 9.598,
+            "completion_tokens": 418,
+            "raw_json_valid": false,
+            "schema_valid": false,
+            "schema_error": "Expecting value: line 1 column 1 (char 0)",
+            "output_preview": "Analisis biaya untuk kuartal keempat (Q4) menunjukkan bahwa tim infrastruktur telah mengalokasikan dana secara strategis untuk meningkatkan ketahanan dan kapasitas komputasi on-premise. Pengadaan dua node bare-metal dengan harga satuan Rp 18.500.000 dan satu unit UPS dengan harga Rp 4.200.000 merupa"
+          }
+        ]
+      },
+      "constrained": {
+        "raw_json_pass": "3/3",
+        "schema_pass": "3/3",
+        "items": [
+          {
+            "id": "torture-01-deployment",
+            "status": 200,
+            "elapsed_s": 1.97,
+            "completion_tokens": 64,
+            "raw_json_valid": true,
+            "schema_valid": true,
+            "schema_error": null,
+            "output_preview": "{\n  \"service\": \"checkout-api\",\n  \"version\": \"v4.12.0\",\n  \"cluster\": \"prod-jkt\",\n  \"strategy\": \"canary\",\n  \"canary_percent\": 15,\n  \"auto_rollback\": true\n}"
+          },
+          {
+            "id": "torture-02-gpu-telemetry",
+            "status": 200,
+            "elapsed_s": 3.024,
+            "completion_tokens": 119,
+            "raw_json_valid": true,
+            "schema_valid": true,
+            "schema_error": null,
+            "output_preview": "{\n  \"host\": \"pc-lab-01\",\n  \"gpu\": {\n    \"model\": \"RTX 4060\",\n    \"vram_used_mib\": 7120,\n    \"vram_total_mib\": 8188,\n    \"temp_c\": 68\n  },\n  \"ram_used_mib\": 21400,\n  \"status\": \"healthy\",\n  \"warnings\": [\n    \"vram_margin_tight\"\n  ]\n}"
+          },
+          {
+            "id": "torture-03-budget",
+            "status": 200,
+            "elapsed_s": 3.136,
+            "completion_tokens": 124,
+            "raw_json_valid": true,
+            "schema_valid": true,
+            "schema_error": null,
+            "output_preview": "{\n  \"quarter\": \"Q4\",\n  \"currency\": \"IDR\",\n  \"status\": \"approved\",\n  \"items\": [\n    {\n      \"name\": \"Bare-metal Node\",\n      \"qty\": 2,\n      \"unit_cost\": 18500000\n    },\n    {\n      \"name\": \"UPS\",\n      \"qty\": 1,\n      \"unit_cost\": 4200000\n    }\n  ],\n  \"approver\": \"CTO\"\n}"
+          }
+        ]
+      }
+    }
+  }
+}

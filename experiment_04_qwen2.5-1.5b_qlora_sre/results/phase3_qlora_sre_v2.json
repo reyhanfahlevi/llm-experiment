@@ -1,0 +1,255 @@
+{
+  "timestamp_utc": "2026-12-17T06:06:45.966306+00:00",
+  "version": "v2-replay-diverse",
+  "base_model": "D:\\Project\\llm-experiments\\models\\Qwen2.5-1.5B-Instruct",
+  "quantization": "NF4 4-bit + double quant + bf16 compute",
+  "lora_config": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 0.00015,
+    "completion_only_loss": true
+  },
+  "train_examples": 256,
+  "test_examples": 20,
+  "trainable_params": 18464768,
+  "total_params": 907081216,
+  "trainable_pct": 2.04,
+  "epochs": 4,
+  "optimizer_steps": 128,
+  "train_time_s": 205.87,
+  "peak_vram_mb": 2874.1,
+  "adapter_dir": "D:\\Project\\llm-experiments\\finetune\\adapters\\qwen2.5-1.5b-sre-qlora-v2",
+  "adapter_size_mb": 70.49,
+  "loss_curve": [
+    {
+      "step": 1,
+      "epoch": 1,
+      "loss": 3.2962
+    },
+    {
+      "step": 16,
+      "epoch": 1,
+      "loss": 0.4779
+    },
+    {
+      "step": 32,
+      "epoch": 1,
+      "loss": 0.2451
+    },
+    {
+      "step": 48,
+      "epoch": 2,
+      "loss": 0.0908
+    },
+    {
+      "step": 64,
+      "epoch": 2,
+      "loss": 0.0494
+    },
+    {
+      "step": 80,
+      "epoch": 3,
+      "loss": 0.004
+    },
+    {
+      "step": 96,
+      "epoch": 3,
+      "loss": 0.0027
+    },
+    {
+      "step": 112,
+      "epoch": 4,
+      "loss": 0.0025
+    },
+    {
+      "step": 128,
+      "epoch": 4,
+      "loss": 0.0018
+    }
+  ],
+  "after": {
+    "n_test": 20,
+    "raw_json_valid": "20/20",
+    "schema_valid": "20/20",
+    "exact_route_team": "18/20",
+    "exact_runbook_id": "20/20",
+    "exact_sla": "20/20",
+    "all_fields_exact": "18/20",
+    "all_fields_pct": 90.0,
+    "samples": [
+      {
+        "id": "test-k8s-004",
+        "category": "k8s",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-K8S-03\", \"pager_duty\": true, \"summary_id\": \"Gangguan pod OOMKill, crash loop, atau disk node Kubernetes.\"}"
+      },
+      {
+        "id": "test-redis-004",
+        "category": "redis",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-REDIS-01\", \"pager_duty\": true, \"summary_id\": \"Kebocoran koneksi atau cache Redis mengancam layanan.\"}"
+      },
+      {
+        "id": "test-postgres-002",
+        "category": "postgres",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-DATA\", \"severity\": \"P2\", \"sla_minutes\": 60, \"runbook_id\": \"RB-PG-02\", \"pager_duty\": false, \"summary_id\": \"Degradasi query, lock, atau replikasi PostgreSQL.\"}"
+      },
+      {
+        "id": "test-k8s-001",
+        "category": "k8s",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-K8S-03\", \"pager_duty\": true, \"summary_id\": \"Gangguan pod OOMKill, crash loop, atau disk node Kubernetes.\"}"
+      },
+      {
+        "id": "test-frontend_api-002",
+        "category": "frontend_api",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-APP\", \"severity\": \"P3\", \"sla_minutes\": 240, \"runbook_id\": \"RB-API-05\", \"pager_duty\": false, \"summary_id\": \"Bug ringan UI, typo, atau error validasi API non-kritis.\"}"
+      },
+      {
+        "id": "test-frontend_api-004",
+        "category": "frontend_api",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": false,
+        "output": "{\"route_team\": \"TEAM-API\", \"severity\": \"P3\", \"sla_minutes\": 240, \"runbook_id\": \"RB-API-05\", \"pager_duty\": false, \"summary_id\": \"Bug ringan UI, typo, atau error validasi API non-kritis.\"}"
+      },
+      {
+        "id": "test-payment-001",
+        "category": "payment",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-PAY\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-BILLING-04\", \"pager_duty\": true, \"summary_id\": \"Kegagalan transaksi QRIS, settlement, atau tagihan ganda.\"}"
+      },
+      {
+        "id": "test-redis-002",
+        "category": "redis",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-REDIS-01\", \"pager_duty\": true, \"summary_id\": \"Kebocoran koneksi atau cache Redis mengancam layanan.\"}"
+      },
+      {
+        "id": "test-redis-003",
+        "category": "redis",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-REDIS-01\", \"pager_duty\": true, \"summary_id\": \"Kebocoran koneksi atau cache Redis mengancam layanan.\"}"
+      },
+      {
+        "id": "test-payment-003",
+        "category": "payment",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-PAY\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-BILLING-04\", \"pager_duty\": true, \"summary_id\": \"Kegagalan transaksi QRIS, settlement, atau tagihan ganda.\"}"
+      },
+      {
+        "id": "test-frontend_api-003",
+        "category": "frontend_api",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-APP\", \"severity\": \"P3\", \"sla_minutes\": 240, \"runbook_id\": \"RB-API-05\", \"pager_duty\": false, \"summary_id\": \"Bug ringan UI, typo, atau error validasi API non-kritis.\"}"
+      },
+      {
+        "id": "test-k8s-002",
+        "category": "k8s",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-K8S-03\", \"pager_duty\": true, \"summary_id\": \"Gangguan pod OOMKill, crash loop, atau disk node Kubernetes.\"}"
+      },
+      {
+        "id": "test-frontend_api-001",
+        "category": "frontend_api",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": false,
+        "output": "{\"route_team\": \"TEAM-API\", \"severity\": \"P3\", \"sla_minutes\": 240, \"runbook_id\": \"RB-API-05\", \"pager_duty\": false, \"summary_id\": \"Error transient, typo, atau malam offline API.\"}"
+      },
+      {
+        "id": "test-postgres-003",
+        "category": "postgres",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-DATA\", \"severity\": \"P2\", \"sla_minutes\": 60, \"runbook_id\": \"RB-PG-02\", \"pager_duty\": false, \"summary_id\": \"Degradasi query, lock, atau replikasi PostgreSQL.\"}"
+      },
+      {
+        "id": "test-redis-001",
+        "category": "redis",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-REDIS-01\", \"pager_duty\": true, \"summary_id\": \"Kebocoran koneksi atau cache Redis mengancam layanan.\"}"
+      },
+      {
+        "id": "test-payment-002",
+        "category": "payment",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-PAY\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-BILLING-04\", \"pager_duty\": true, \"summary_id\": \"Kegagalan transaksi QRIS, settlement, atau tagihan ganda.\"}"
+      },
+      {
+        "id": "test-payment-004",
+        "category": "payment",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-PAY\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-BILLING-04\", \"pager_duty\": true, \"summary_id\": \"Kegagalan transaksi QRIS, settlement, atau tagihan ganda.\"}"
+      },
+      {
+        "id": "test-k8s-003",
+        "category": "k8s",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-INFRA\", \"severity\": \"P1\", \"sla_minutes\": 15, \"runbook_id\": \"RB-K8S-03\", \"pager_duty\": true, \"summary_id\": \"Gangguan pod OOMKill, crash loop, atau disk node Kubernetes.\"}"
+      },
+      {
+        "id": "test-postgres-001",
+        "category": "postgres",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-DATA\", \"severity\": \"P2\", \"sla_minutes\": 60, \"runbook_id\": \"RB-PG-02\", \"pager_duty\": false, \"summary_id\": \"Degradasi query, lock, atau replikasi PostgreSQL.\"}"
+      },
+      {
+        "id": "test-postgres-004",
+        "category": "postgres",
+        "raw_json": true,
+        "schema_valid": true,
+        "all_exact": true,
+        "output": "{\"route_team\": \"TEAM-DATA\", \"severity\": \"P2\", \"sla_minutes\": 60, \"runbook_id\": \"RB-PG-02\", \"pager_duty\": false, \"summary_id\": \"Degradasi query, lock, atau replikasi PostgreSQL.\"}"
+      }
+    ],
+    "retention": [
+      {
+        "id": "ret-python",
+        "prompt": "Tulis fungsi Python singkat `is_palindrome(s: str) -> bool` tanpa penjelasan panjang.",
+        "output": "```python\ndef is_palindrome(s: str) -> bool:\n    return s == s[::-1]\n```"
+      },
+      {
+        "id": "ret-kv-id",
+        "prompt": "Jelaskan dalam 2 kalimat Bahasa Indonesia apa fungsi KV Cache pada LLM.",
+        "output": "KV Cache adalah mekanisme memori yang menyimpan hasil perhitungan sebelumnya di depan sistem untuk mengurangi latensi pertanyaan selanjutnya. Dengan menjaga beberapa kesetaraan output, sistem dapat meningkatkan ketahanannya terhadap gangguan jaringan dan lonjakan trafik."
+      }
+    ]
+  }
+}

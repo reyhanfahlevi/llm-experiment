@@ -1,0 +1,218 @@
+{
+  "timestamp_utc": "2026-12-02T08:55:32.818051+00:00",
+  "model_path": "D:\\Project\\llm-experiments\\models\\Qwen3.6-35B-A3B-UD-IQ4_XS.gguf",
+  "ctx": 16384,
+  "haystack_chars": 33545,
+  "formats": {
+    "f16": {
+      "score": "4/4",
+      "passed": 4,
+      "total": 4,
+      "avg_ttft_s": 37.607,
+      "avg_decode_tok_s": 29.69,
+      "probes": [
+        {
+          "id": "needle-1-quota",
+          "response": "18450",
+          "ttft_s": 81.683,
+          "total_s": 81.874,
+          "decode_tok_s": 26.19,
+          "prompt_tokens": 11051,
+          "completion_tokens": 5,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-2-incident",
+          "response": "Berdasarkan catatan log audit darurat dalam arsip:\n\n*   **Nama Pod:** worker-billing-04\n*   **Penyebab:** memory leak di Redis pool\n*   **Versi Komponen:** v7.2.4",
+          "ttft_s": 22.774,
+          "total_s": 24.418,
+          "decode_tok_s": 31.63,
+          "prompt_tokens": 11058,
+          "completion_tokens": 52,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-3-checksum",
+          "response": "\"9f84c2e1-b73a-4410\"",
+          "ttft_s": 23.033,
+          "total_s": 23.623,
+          "decode_tok_s": 32.17,
+          "prompt_tokens": 11040,
+          "completion_tokens": 19,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-4-json",
+          "response": "{\"quota\": 18450, \"pod\": \"worker-billing-04\", \"checksum\": \"9f84c2e1-b73a-4410\"}",
+          "ttft_s": 22.938,
+          "total_s": 24.433,
+          "decode_tok_s": 28.76,
+          "prompt_tokens": 11064,
+          "completion_tokens": 43,
+          "grade": {
+            "passed": true,
+            "json_valid": true,
+            "parsed": {
+              "quota": 18450,
+              "pod": "worker-billing-04",
+              "checksum": "9f84c2e1-b73a-4410"
+            }
+          }
+        }
+      ],
+      "vram": {
+        "vram_plan_line": "[15:55:48] plan: weights+state+scratch 2880 MB (KV 320 MB for 16384 tokens, prefill 530 MB), expert slots 3490 MB, resident experts 2471/10240",
+        "kv_mb": 320
+      }
+    },
+    "q8": {
+      "score": "4/4",
+      "passed": 4,
+      "total": 4,
+      "avg_ttft_s": 42.104,
+      "avg_decode_tok_s": 25.61,
+      "probes": [
+        {
+          "id": "needle-1-quota",
+          "response": "18450",
+          "ttft_s": 91.529,
+          "total_s": 91.752,
+          "decode_tok_s": 22.43,
+          "prompt_tokens": 11051,
+          "completion_tokens": 5,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-2-incident",
+          "response": "Berdasarkan catatan log audit darurat dalam arsip:\n\n*   **Nama Pod:** `worker-billing-04`\n*   **Penyebab:** Memory leak di Redis pool\n*   **Versi Komponen:** v7.2.4",
+          "ttft_s": 25.468,
+          "total_s": 27.366,
+          "decode_tok_s": 28.44,
+          "prompt_tokens": 11058,
+          "completion_tokens": 54,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-3-checksum",
+          "response": "\"9f84c2e1-b73a-4410\"",
+          "ttft_s": 25.881,
+          "total_s": 26.547,
+          "decode_tok_s": 28.51,
+          "prompt_tokens": 11040,
+          "completion_tokens": 19,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-4-json",
+          "response": "{\"quota\": 18450, \"pod\": \"worker-billing-04\", \"checksum\": \"9f84c2e1-b73a-4410\"}",
+          "ttft_s": 25.539,
+          "total_s": 27.403,
+          "decode_tok_s": 23.07,
+          "prompt_tokens": 11064,
+          "completion_tokens": 43,
+          "grade": {
+            "passed": true,
+            "json_valid": true,
+            "parsed": {
+              "quota": 18450,
+              "pod": "worker-billing-04",
+              "checksum": "9f84c2e1-b73a-4410"
+            }
+          }
+        }
+      ],
+      "vram": {
+        "vram_plan_line": "[15:58:46] plan: weights+state+scratch 2730 MB (KV 170 MB for 16384 tokens, prefill 530 MB), expert slots 3638 MB, resident experts 2576/10240",
+        "kv_mb": 170
+      }
+    },
+    "q4": {
+      "score": "4/4",
+      "passed": 4,
+      "total": 4,
+      "avg_ttft_s": 38.416,
+      "avg_decode_tok_s": 30.41,
+      "probes": [
+        {
+          "id": "needle-1-quota",
+          "response": "18450",
+          "ttft_s": 82.612,
+          "total_s": 82.795,
+          "decode_tok_s": 27.31,
+          "prompt_tokens": 11051,
+          "completion_tokens": 5,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-2-incident",
+          "response": "Berdasarkan catatan log audit darurat dalam arsip:\n\n*   **Nama Pod:** `worker-billing-04`\n*   **Penyebab:** Memory leak di Redis pool\n*   **Versi Komponen:** v7.2.4",
+          "ttft_s": 24.194,
+          "total_s": 25.866,
+          "decode_tok_s": 32.29,
+          "prompt_tokens": 11058,
+          "completion_tokens": 54,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-3-checksum",
+          "response": "\"9f84c2e1-b73a-4410\"",
+          "ttft_s": 23.437,
+          "total_s": 24.023,
+          "decode_tok_s": 32.37,
+          "prompt_tokens": 11040,
+          "completion_tokens": 19,
+          "grade": {
+            "passed": true,
+            "missing": []
+          }
+        },
+        {
+          "id": "needle-4-json",
+          "response": "{\"quota\": 18450, \"pod\": \"worker-billing-04\", \"checksum\": \"9f84c2e1-b73a-4410\"}",
+          "ttft_s": 23.422,
+          "total_s": 24.872,
+          "decode_tok_s": 29.65,
+          "prompt_tokens": 11064,
+          "completion_tokens": 43,
+          "grade": {
+            "passed": true,
+            "json_valid": true,
+            "parsed": {
+              "quota": 18450,
+              "pod": "worker-billing-04",
+              "checksum": "9f84c2e1-b73a-4410"
+            }
+          }
+        }
+      ],
+      "vram": {
+        "vram_plan_line": "[16:01:40] plan: weights+state+scratch 2650 MB (KV 90 MB for 16384 tokens, prefill 530 MB), expert slots 3716 MB, resident experts 2631/10240",
+        "kv_mb": 90
+      }
+    }
+  }
+}

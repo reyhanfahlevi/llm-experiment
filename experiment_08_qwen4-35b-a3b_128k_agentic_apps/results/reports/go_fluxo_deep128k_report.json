@@ -1,0 +1,184 @@
+{
+  "timestamp_utc": "2026-12-17T06:51:18.136835+00:00",
+  "framework": "github.com/leviantech/fluxo v0.4.0 (Deep 128K Stress)",
+  "backend_url": "http://127.0.0.1:8080",
+  "guardrail_mode": "block",
+  "guardrail_blocks": 0,
+  "passed_independent_verification": false,
+  "max_prompt_tokens": 85886,
+  "files_created": [
+    "app.go",
+    "export.go",
+    "fluxo-trial.exe",
+    "go.mod",
+    "go.sum",
+    "handlers_comments.go",
+    "handlers_events.go",
+    "handlers_issues.go",
+    "handlers_milestones.go",
+    "handlers_projects.go",
+    "handlers_webhooks.go",
+    "main.go",
+    "metrics.go",
+    "middleware.go",
+    "models.go",
+    "store.go",
+    "store_test.go"
+  ],
+  "total_turns": 12,
+  "tool_counts": {
+    "write": 8,
+    "edit": 3
+  },
+  "total_prompt_tokens": 959114,
+  "total_completion_tokens": 17942,
+  "total_llm_s": 452.66,
+  "avg_eff_tok_s": 39.64,
+  "wall_clock_s": 452.7,
+  "turns": [
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 71790,
+      "completion_tokens": 2423,
+      "elapsed_s": 133.36,
+      "eff_tok_s": 18.17,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 74237,
+      "completion_tokens": 3732,
+      "elapsed_s": 69.96,
+      "eff_tok_s": 53.34,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 3,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 77994,
+      "completion_tokens": 889,
+      "elapsed_s": 20.5,
+      "eff_tok_s": 43.36,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 4,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 78910,
+      "completion_tokens": 804,
+      "elapsed_s": 18.12,
+      "eff_tok_s": 44.38,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 5,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 79740,
+      "completion_tokens": 737,
+      "elapsed_s": 17.79,
+      "eff_tok_s": 41.42,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 6,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 80501,
+      "completion_tokens": 1055,
+      "elapsed_s": 24.61,
+      "eff_tok_s": 42.88,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 7,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 81580,
+      "completion_tokens": 286,
+      "elapsed_s": 6.84,
+      "eff_tok_s": 41.82,
+      "tool_calls": [
+        "edit"
+      ]
+    },
+    {
+      "turn": 8,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 81883,
+      "completion_tokens": 114,
+      "elapsed_s": 2.91,
+      "eff_tok_s": 39.2,
+      "tool_calls": [
+        "edit"
+      ]
+    },
+    {
+      "turn": 9,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 82014,
+      "completion_tokens": 123,
+      "elapsed_s": 3.21,
+      "eff_tok_s": 38.27,
+      "tool_calls": [
+        "edit"
+      ]
+    },
+    {
+      "turn": 10,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 82154,
+      "completion_tokens": 248,
+      "elapsed_s": 5.55,
+      "eff_tok_s": 44.67,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 11,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 82425,
+      "completion_tokens": 3435,
+      "elapsed_s": 66.92,
+      "eff_tok_s": 51.33,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 12,
+      "finish_reason": "length",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 85886,
+      "completion_tokens": 4096,
+      "elapsed_s": 82.88,
+      "eff_tok_s": 49.42,
+      "tool_calls": []
+    }
+  ],
+  "verify_returncode": 1,
+  "verify_output": "FAIL\tfluxo-trial [build failed]\nFAIL\n\n# fluxo-trial [fluxo-trial.test]\n.\\export.go:11:2: \"github.com/leviantech/fluxo\" imported and not used\n.\\export.go:116:2: declared and not used: project\n.\\app.go:4:2: \"github.com/gin-gonic/gin\" imported and not used"
+}

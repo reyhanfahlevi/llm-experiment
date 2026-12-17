@@ -1,0 +1,564 @@
+{
+  "timestamp_utc": "2026-12-02T09:32:49.383820+00:00",
+  "runs": {
+    "9b_llama_baseline": {
+      "status": "ok",
+      "avg_ttft_s": 0.527,
+      "avg_decode_tok_s": 43.04,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 0.982,
+          "total_s": 13.23,
+          "completion_tokens": 512,
+          "decode_tok_s": 41.8,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 842,
+            "prompt_ms": 959.125,
+            "prompt_per_token_ms": 1.139103325415677,
+            "prompt_per_second": 877.88348755376,
+            "predicted_n": 512,
+            "predicted_ms": 12250.245,
+            "predicted_per_token_ms": 23.973082191780822,
+            "predicted_per_second": 41.71345144525681
+          },
+          "parity_prefix120": true,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\nconst MaxRetries = 3\n\ntyp"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 0.345,
+          "total_s": 10.315,
+          "completion_tokens": 444,
+          "decode_tok_s": 44.54,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 278,
+            "prompt_ms": 260.582,
+            "prompt_per_token_ms": 0.9373453237410072,
+            "prompt_per_second": 1066.8426829174693,
+            "predicted_n": 444,
+            "predicted_ms": 9969.317,
+            "predicted_per_token_ms": 22.504101580135437,
+            "predicted_per_second": 44.436344034400754
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 0.254,
+          "total_s": 12.221,
+          "completion_tokens": 512,
+          "decode_tok_s": 42.78,
+          "timings": {
+            "cache_n": 20,
+            "prompt_n": 73,
+            "prompt_ms": 188.3,
+            "prompt_per_token_ms": 2.5794520547945208,
+            "prompt_per_second": 387.67923526287836,
+            "predicted_n": 512,
+            "predicted_ms": 11966.957,
+            "predicted_per_token_ms": 23.418702544031312,
+            "predicted_per_second": 42.70091385805097
+          },
+          "parity_prefix120": true,
+          "output_preview": "**Panduan Teknis: KV Cache Quantization & Speculative Decoding pada GPU 8 GB VRAM**\n\n**1. Prinsip Kerja**\nKV Cache menyi"
+        }
+      ],
+      "log_stats": {}
+    },
+    "9b_llama_draft08b_nmax6": {
+      "status": "ok",
+      "avg_ttft_s": 0.379,
+      "avg_decode_tok_s": 47.3,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 0.585,
+          "total_s": 11.705,
+          "completion_tokens": 512,
+          "decode_tok_s": 46.04,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 842,
+            "prompt_ms": 580.914,
+            "prompt_per_token_ms": 0.6899216152019002,
+            "prompt_per_second": 1449.4400203816745,
+            "predicted_n": 512,
+            "predicted_ms": 11120.349,
+            "predicted_per_token_ms": 21.76193542074364,
+            "predicted_per_second": 45.95179521793785
+          },
+          "parity_prefix120": true,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\nconst MaxRetries = 3\n\ntyp"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 0.306,
+          "total_s": 9.467,
+          "completion_tokens": 444,
+          "decode_tok_s": 48.47,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 278,
+            "prompt_ms": 219.97,
+            "prompt_per_token_ms": 0.7912589928057554,
+            "prompt_per_second": 1263.8087011865255,
+            "predicted_n": 444,
+            "predicted_ms": 9160.796,
+            "predicted_per_token_ms": 20.678997742663658,
+            "predicted_per_second": 48.358243104638504
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 0.246,
+          "total_s": 11.051,
+          "completion_tokens": 512,
+          "decode_tok_s": 47.39,
+          "timings": {
+            "cache_n": 20,
+            "prompt_n": 73,
+            "prompt_ms": 187.068,
+            "prompt_per_token_ms": 2.562575342465754,
+            "prompt_per_second": 390.23242884940237,
+            "predicted_n": 512,
+            "predicted_ms": 10804.738,
+            "predicted_per_token_ms": 21.144301369863012,
+            "predicted_per_second": 47.29406673257603
+          },
+          "parity_prefix120": true,
+          "output_preview": "**Panduan Teknis: KV Cache Quantization & Speculative Decoding pada GPU 8 GB VRAM**\n\n**1. Prinsip Kerja**\nKV Cache menyi"
+        }
+      ],
+      "log_stats": {}
+    },
+    "9b_llama_draft08b_nmax10": {
+      "status": "ok",
+      "avg_ttft_s": 0.355,
+      "avg_decode_tok_s": 46.6,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 0.5,
+          "total_s": 11.107,
+          "completion_tokens": 512,
+          "decode_tok_s": 48.27,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 842,
+            "prompt_ms": 496.544,
+            "prompt_per_token_ms": 0.5897197149643705,
+            "prompt_per_second": 1695.7208223239027,
+            "predicted_n": 512,
+            "predicted_ms": 10606.96,
+            "predicted_per_token_ms": 20.7572602739726,
+            "predicted_per_second": 48.17591468243493
+          },
+          "parity_prefix120": true,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\nconst MaxRetries = 3\n\ntyp"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 0.294,
+          "total_s": 9.71,
+          "completion_tokens": 444,
+          "decode_tok_s": 47.16,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 278,
+            "prompt_ms": 219.289,
+            "prompt_per_token_ms": 0.7888093525179856,
+            "prompt_per_second": 1267.733447642153,
+            "predicted_n": 444,
+            "predicted_ms": 9415.296,
+            "predicted_per_token_ms": 21.253489841986458,
+            "predicted_per_second": 47.051096428619985
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 0.27,
+          "total_s": 11.811,
+          "completion_tokens": 512,
+          "decode_tok_s": 44.36,
+          "timings": {
+            "cache_n": 20,
+            "prompt_n": 73,
+            "prompt_ms": 200.709,
+            "prompt_per_token_ms": 2.749438356164384,
+            "prompt_per_second": 363.71064576077805,
+            "predicted_n": 512,
+            "predicted_ms": 11541.186,
+            "predicted_per_token_ms": 22.58549119373777,
+            "predicted_per_second": 44.276212167449685
+          },
+          "parity_prefix120": true,
+          "output_preview": "**Panduan Teknis: KV Cache Quantization & Speculative Decoding pada GPU 8 GB VRAM**\n\n**1. Prinsip Kerja**\nKV Cache menyi"
+        }
+      ],
+      "log_stats": {}
+    },
+    "35b_llama_baseline": {
+      "status": "ok",
+      "avg_ttft_s": 11.057,
+      "avg_decode_tok_s": 24.02,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 22.35,
+          "total_s": 44.937,
+          "completion_tokens": 512,
+          "decode_tok_s": 22.67,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 842,
+            "prompt_ms": 22346.195,
+            "prompt_per_token_ms": 26.53942399049881,
+            "prompt_per_second": 37.67979291329016,
+            "predicted_n": 512,
+            "predicted_ms": 22587.038,
+            "predicted_per_token_ms": 44.20163992172211,
+            "predicted_per_second": 22.623595001699645
+          },
+          "parity_prefix120": true,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"errors\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\ntype OrderRecor"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 6.84,
+          "total_s": 24.745,
+          "completion_tokens": 444,
+          "decode_tok_s": 24.8,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 278,
+            "prompt_ms": 6760.823,
+            "prompt_per_token_ms": 24.319507194244604,
+            "prompt_per_second": 41.11925426830432,
+            "predicted_n": 444,
+            "predicted_ms": 17904.325,
+            "predicted_per_token_ms": 40.4160835214447,
+            "predicted_per_second": 24.74262503612954
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 3.98,
+          "total_s": 24.798,
+          "completion_tokens": 512,
+          "decode_tok_s": 24.59,
+          "timings": {
+            "cache_n": 20,
+            "prompt_n": 73,
+            "prompt_ms": 3907.486,
+            "prompt_per_token_ms": 53.52720547945205,
+            "prompt_per_second": 18.682088688225626,
+            "predicted_n": 512,
+            "predicted_ms": 20818.058,
+            "predicted_per_token_ms": 40.73983953033268,
+            "predicted_per_second": 24.54599751811624
+          },
+          "parity_prefix120": true,
+          "output_preview": "**Panduan Teknis: Optimasi Inference LLM pada GPU 8 GB VRAM**\n\n**1. Prinsip Kerja**\nPada GPU dengan VRAM terbatas (8 GB)"
+        }
+      ],
+      "log_stats": {}
+    },
+    "35b_llama_draft08b_nmax6": {
+      "status": "ok",
+      "avg_ttft_s": 8.749,
+      "avg_decode_tok_s": 24.58,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 14.96,
+          "total_s": 35.409,
+          "completion_tokens": 512,
+          "decode_tok_s": 25.04,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 842,
+            "prompt_ms": 14956.665,
+            "prompt_per_token_ms": 17.763260095011876,
+            "prompt_per_second": 56.29597239758996,
+            "predicted_n": 512,
+            "predicted_ms": 20449.255,
+            "predicted_per_token_ms": 40.01811154598826,
+            "predicted_per_second": 24.98868540687668
+          },
+          "parity_prefix120": true,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"errors\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\ntype OrderRecor"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 6.871,
+          "total_s": 24.718,
+          "completion_tokens": 444,
+          "decode_tok_s": 24.88,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 278,
+            "prompt_ms": 6791.52,
+            "prompt_per_token_ms": 24.42992805755396,
+            "prompt_per_second": 40.93339929794803,
+            "predicted_n": 444,
+            "predicted_ms": 17846.203,
+            "predicted_per_token_ms": 40.28488261851016,
+            "predicted_per_second": 24.82320749125178
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 4.416,
+          "total_s": 25.9,
+          "completion_tokens": 512,
+          "decode_tok_s": 23.83,
+          "timings": {
+            "cache_n": 20,
+            "prompt_n": 73,
+            "prompt_ms": 4350.024,
+            "prompt_per_token_ms": 59.5893698630137,
+            "prompt_per_second": 16.781516607724463,
+            "predicted_n": 512,
+            "predicted_ms": 21484.533,
+            "predicted_per_token_ms": 42.04409589041096,
+            "predicted_per_second": 23.784552356804777
+          },
+          "parity_prefix120": true,
+          "output_preview": "**Panduan Teknis: Optimasi Inference LLM pada GPU 8 GB VRAM**\n\n**1. Prinsip Kerja**\nPada GPU dengan VRAM terbatas (8 GB)"
+        }
+      ],
+      "log_stats": {}
+    },
+    "35b_rs_spec_none": {
+      "status": "ok",
+      "avg_ttft_s": 6.478,
+      "avg_decode_tok_s": 40.62,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 10.948,
+          "total_s": 24.301,
+          "completion_tokens": 512,
+          "decode_tok_s": 38.34,
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 13394.8486,
+            "predicted_n": 512,
+            "predicted_per_second": 38.22364964991094,
+            "predicted_per_token_ms": 26.161813671875,
+            "prompt_ms": 10892.6325,
+            "prompt_n": 842,
+            "prompt_per_second": 77.29995480890409,
+            "prompt_per_token_ms": 12.936618171021378
+          },
+          "parity_prefix120": true,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"errors\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\nconst MaxRetrie"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 5.103,
+          "total_s": 15.618,
+          "completion_tokens": 443,
+          "decode_tok_s": 42.13,
+          "timings": {
+            "cache_n": 20,
+            "predicted_ms": 10541.0486,
+            "predicted_n": 443,
+            "predicted_per_second": 42.026179444804,
+            "predicted_per_token_ms": 23.7946920993228,
+            "prompt_ms": 5065.825,
+            "prompt_n": 258,
+            "prompt_per_second": 50.92951296185715,
+            "prompt_per_token_ms": 19.634980620155037
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 3.382,
+          "total_s": 15.651,
+          "completion_tokens": 508,
+          "decode_tok_s": 41.4,
+          "timings": {
+            "cache_n": 20,
+            "predicted_ms": 12290.698600000002,
+            "predicted_n": 508,
+            "predicted_per_second": 41.332068788994626,
+            "predicted_per_token_ms": 24.194288582677167,
+            "prompt_ms": 3350.7291999999998,
+            "prompt_n": 73,
+            "prompt_per_second": 21.786302515882216,
+            "prompt_per_token_ms": 45.9004
+          },
+          "parity_prefix120": true,
+          "output_preview": "**Panduan Teknis: Optimasi Inference LLM pada GPU 8 GB VRAM**\n\n**1. Prinsip Kerja**\nPada GPU dengan VRAM terbatas (8 GB)"
+        }
+      ],
+      "log_stats": {
+        "rs_spec_lines": [
+          "drafts and the short-prompt threshold are defaults: run `rustingstrata calibrate --model D:\\Project\\llm-experiments\\models\\Qwen3.6-35B-A3B-UD-IQ4_XS.gguf` (once per model; `--samples` bounds the run)"
+        ],
+        "vram_plan": "plan: weights+state+scratch 2645 MB (KV 85 MB for 8192 tokens, prefill 530 MB), expert slots 3728 MB, resident experts 2640/10240"
+      }
+    },
+    "35b_rs_spec_suffix": {
+      "status": "ok",
+      "avg_ttft_s": 5.573,
+      "avg_decode_tok_s": 44.38,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 8.477,
+          "total_s": 17.273,
+          "completion_tokens": 512,
+          "decode_tok_s": 58.21,
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 8821.1044,
+            "predicted_n": 512,
+            "predicted_per_second": 58.0426187904544,
+            "predicted_per_token_ms": 17.22871953125,
+            "prompt_ms": 8429.225900000001,
+            "prompt_n": 842,
+            "prompt_per_second": 99.89054866829466,
+            "prompt_per_token_ms": 10.010957125890737
+          },
+          "parity_prefix120": false,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"errors\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\ntype OrderRecor"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 4.963,
+          "total_s": 17.027,
+          "completion_tokens": 443,
+          "decode_tok_s": 36.72,
+          "timings": {
+            "cache_n": 20,
+            "predicted_ms": 12081.671999999999,
+            "predicted_n": 443,
+            "predicted_per_second": 36.66711031387047,
+            "predicted_per_token_ms": 27.272397291196384,
+            "prompt_ms": 4935.009,
+            "prompt_n": 258,
+            "prompt_per_second": 52.27953991573268,
+            "prompt_per_token_ms": 19.127941860465118
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 3.278,
+          "total_s": 16.682,
+          "completion_tokens": 512,
+          "decode_tok_s": 38.2,
+          "timings": {
+            "cache_n": 20,
+            "predicted_ms": 13423.7695,
+            "predicted_n": 512,
+            "predicted_per_second": 38.1412985376425,
+            "predicted_per_token_ms": 26.2182998046875,
+            "prompt_ms": 3249.2741,
+            "prompt_n": 73,
+            "prompt_per_second": 22.466556453332146,
+            "prompt_per_token_ms": 44.51060410958904
+          },
+          "parity_prefix120": false,
+          "output_preview": "**Panduan Teknis: Optimasi Inference LLM pada GPU 8 GB VRAM**\n\nPada perangkat dengan keterbatasan memori 8 GB VRAM, menj"
+        }
+      ],
+      "log_stats": {
+        "rs_spec_lines": [
+          "drafts and the short-prompt threshold are defaults: run `rustingstrata calibrate --model D:\\Project\\llm-experiments\\models\\Qwen3.6-35B-A3B-UD-IQ4_XS.gguf` (once per model; `--samples` bounds the run)"
+        ],
+        "vram_plan": "plan: weights+state+scratch 2951 MB (KV 85 MB for 8192 tokens, prefill 530 MB), expert slots 3422 MB, resident experts 2423/10240"
+      }
+    },
+    "35b_rs_spec_ngram_map_k": {
+      "status": "ok",
+      "avg_ttft_s": 5.495,
+      "avg_decode_tok_s": 47.52,
+      "prompts": [
+        {
+          "id": "spec-code-refactor",
+          "ttft_s": 8.076,
+          "total_s": 17.447,
+          "completion_tokens": 512,
+          "decode_tok_s": 54.64,
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 9394.5977,
+            "predicted_n": 512,
+            "predicted_per_second": 54.49940661109948,
+            "predicted_per_token_ms": 18.3488236328125,
+            "prompt_ms": 8041.4291,
+            "prompt_n": 842,
+            "prompt_per_second": 104.70775648572217,
+            "prompt_per_token_ms": 9.550390855106889
+          },
+          "parity_prefix120": true,
+          "output_preview": "```go\npackage main\n\nimport (\n\t\"context\"\n\t\"encoding/json\"\n\t\"errors\"\n\t\"log\"\n\t\"net/http\"\n\t\"sync\"\n\t\"time\"\n)\n\nconst MaxRetrie"
+        },
+        {
+          "id": "spec-json-extract",
+          "ttft_s": 5.02,
+          "total_s": 15.282,
+          "completion_tokens": 443,
+          "decode_tok_s": 43.17,
+          "timings": {
+            "cache_n": 20,
+            "predicted_ms": 10278.7563,
+            "predicted_n": 443,
+            "predicted_per_second": 43.09859938988922,
+            "predicted_per_token_ms": 23.20261015801354,
+            "prompt_ms": 4993.0598,
+            "prompt_n": 258,
+            "prompt_per_second": 51.671722417584505,
+            "prompt_per_token_ms": 19.35294496124031
+          },
+          "parity_prefix120": true,
+          "output_preview": "[\n  {\n    \"order_id\": \"ORD-8801\",\n    \"customer\": \"Andi Wijaya\",\n    \"city\": \"Jakarta\",\n    \"items_count\": 3,\n    \"total"
+        },
+        {
+          "id": "spec-id-prose",
+          "ttft_s": 3.388,
+          "total_s": 14.828,
+          "completion_tokens": 512,
+          "decode_tok_s": 44.76,
+          "timings": {
+            "cache_n": 20,
+            "predicted_ms": 11459.806199999999,
+            "predicted_n": 512,
+            "predicted_per_second": 44.677893418476835,
+            "predicted_per_token_ms": 22.382433984374998,
+            "prompt_ms": 3359.0087999999996,
+            "prompt_n": 73,
+            "prompt_per_second": 21.732601593660608,
+            "prompt_per_token_ms": 46.01381917808219
+          },
+          "parity_prefix120": false,
+          "output_preview": "**Panduan Teknis: Optimasi Inference LLM pada GPU 8 GB VRAM**\n\nPada perangkat dengan keterbatasan memori 8 GB VRAM, efis"
+        }
+      ],
+      "log_stats": {
+        "rs_spec_lines": [
+          "drafts and the short-prompt threshold are defaults: run `rustingstrata calibrate --model D:\\Project\\llm-experiments\\models\\Qwen3.6-35B-A3B-UD-IQ4_XS.gguf` (once per model; `--samples` bounds the run)"
+        ],
+        "vram_plan": "plan: weights+state+scratch 2951 MB (KV 85 MB for 8192 tokens, prefill 530 MB), expert slots 3422 MB, resident experts 2423/10240"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+*.exe
+*.dll
+*.log
+.venv*/
+__pycache__/
+*.pyc
+target/
+.DS_Store
+.env
