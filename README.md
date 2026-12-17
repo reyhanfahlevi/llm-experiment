@@ -1,5 +1,7 @@
 # Local Open-Weight LLM Experiments (`RTX 4060 8GB` + `32 GB DDR5-6200`)
 
+> **Executive Summary Report**: Read [**`SUMMARY.md`**](./SUMMARY.md) for the consolidated findings, benchmark tables, and recommended configurations across all 9 experiments.
+
 Structured collection of local open-weight LLM experiments grouped by **model** and **experiment track**. Each experiment folder follows a consistent layout:
 
 ```text
