@@ -5,6 +5,6 @@
 - **Objective**: Tune MTP (`mtp=2`), 41-layer domain expert profiles, Anti-Loop sampling, EleutherAI `lm-eval` (`gsm8k`, `ifeval`), and 64K NIAH (`47,298` prompt tokens) comparing `kv=q4` vs `kv=q8`.
 
 ## Key Findings
-- **Daily Driver (`64K`, CUDA, `mtp=2`, `-AntiLoop`)**: **67.8–74.1 tok/s** avg, **87.4 tok/s** peak across 607 real agentic coding requests (`93.9%–99.7%` spec accept rate).
+- **Calibration (`mtp=2, short=2049`)**: Boosted decode +78% (`44.9 → 80.1 tok/s`) with 41-layer domain expert profiles (`coding-backend.f32` +73% decode, 4.5x prefill vs wrong domain).
 - **EleutherAI `lm-eval` (`think=off`)**: `gsm8k` **90.0%** (27/30), `ifeval` **84.44%** `inst_level` / **76.67%** `prompt_level`.
 - **NIAH 64K (`47,298` prompt tokens)**: Both `q4` and `q8` scored **4 / 4 (100% recall)**; `kv=q8` was **+46.8% faster decode** (`32.99` vs `22.47 tok/s`) and **2.26x faster TTFT** (`56.18s` vs `127.26s`).
