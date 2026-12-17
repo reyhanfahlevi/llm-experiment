@@ -1,0 +1,438 @@
+{
+  "timestamp_utc": "2026-12-17T08:21:37.970453+00:00",
+  "model": "Qwen4-35B-A3B-Uncensored-Heretic-v3-UD-IQ4_XS (128K)",
+  "passed_verification": false,
+  "total_turns": 34,
+  "tool_counts": {
+    "bash": 22,
+    "read": 13,
+    "write": 7,
+    "edit": 2
+  },
+  "total_prompt_tokens": 591327,
+  "total_completion_tokens": 7580,
+  "avg_eff_tok_s": 49.43,
+  "wall_clock_s": 174.79,
+  "turns": [
+    {
+      "turn": 1,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 812,
+      "completion_tokens": 66,
+      "elapsed_s": 4.88,
+      "eff_tok_s": 13.52,
+      "tool_calls": [
+        "bash",
+        "bash"
+      ]
+    },
+    {
+      "turn": 2,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 951,
+      "completion_tokens": 58,
+      "elapsed_s": 1.44,
+      "eff_tok_s": 40.23,
+      "tool_calls": [
+        "bash",
+        "bash"
+      ]
+    },
+    {
+      "turn": 3,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 1924,
+      "completion_tokens": 120,
+      "elapsed_s": 4.49,
+      "eff_tok_s": 26.73,
+      "tool_calls": [
+        "read",
+        "read",
+        "read",
+        "read",
+        "read"
+      ]
+    },
+    {
+      "turn": 4,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 6412,
+      "completion_tokens": 100,
+      "elapsed_s": 5.43,
+      "eff_tok_s": 18.41,
+      "tool_calls": [
+        "read",
+        "read",
+        "read",
+        "read"
+      ]
+    },
+    {
+      "turn": 5,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 8722,
+      "completion_tokens": 75,
+      "elapsed_s": 3.21,
+      "eff_tok_s": 23.33,
+      "tool_calls": [
+        "read",
+        "read",
+        "read"
+      ]
+    },
+    {
+      "turn": 6,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 15532,
+      "completion_tokens": 70,
+      "elapsed_s": 7.16,
+      "eff_tok_s": 9.78,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 7,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 15646,
+      "completion_tokens": 64,
+      "elapsed_s": 1.52,
+      "eff_tok_s": 42.14,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 8,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 15778,
+      "completion_tokens": 61,
+      "elapsed_s": 1.89,
+      "eff_tok_s": 32.29,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 9,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16092,
+      "completion_tokens": 61,
+      "elapsed_s": 3.0,
+      "eff_tok_s": 20.3,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 10,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16221,
+      "completion_tokens": 61,
+      "elapsed_s": 1.68,
+      "eff_tok_s": 36.29,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 11,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16379,
+      "completion_tokens": 61,
+      "elapsed_s": 1.79,
+      "eff_tok_s": 34.03,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 12,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16513,
+      "completion_tokens": 63,
+      "elapsed_s": 1.79,
+      "eff_tok_s": 35.15,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 13,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16736,
+      "completion_tokens": 62,
+      "elapsed_s": 2.57,
+      "eff_tok_s": 24.08,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 14,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 16977,
+      "completion_tokens": 61,
+      "elapsed_s": 2.11,
+      "eff_tok_s": 28.87,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 15,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17079,
+      "completion_tokens": 62,
+      "elapsed_s": 1.35,
+      "eff_tok_s": 45.93,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 16,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17264,
+      "completion_tokens": 62,
+      "elapsed_s": 1.7,
+      "eff_tok_s": 36.37,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 17,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17383,
+      "completion_tokens": 62,
+      "elapsed_s": 1.49,
+      "eff_tok_s": 41.65,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 18,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17495,
+      "completion_tokens": 63,
+      "elapsed_s": 1.41,
+      "eff_tok_s": 44.83,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 19,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 17646,
+      "completion_tokens": 352,
+      "elapsed_s": 6.96,
+      "eff_tok_s": 50.59,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 20,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 18021,
+      "completion_tokens": 213,
+      "elapsed_s": 3.25,
+      "eff_tok_s": 65.6,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 21,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 18257,
+      "completion_tokens": 887,
+      "elapsed_s": 14.06,
+      "eff_tok_s": 63.07,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 22,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 19169,
+      "completion_tokens": 936,
+      "elapsed_s": 12.69,
+      "eff_tok_s": 73.78,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 23,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 20130,
+      "completion_tokens": 353,
+      "elapsed_s": 4.92,
+      "eff_tok_s": 71.74,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 24,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 20508,
+      "completion_tokens": 241,
+      "elapsed_s": 3.92,
+      "eff_tok_s": 61.46,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 25,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 20773,
+      "completion_tokens": 1731,
+      "elapsed_s": 23.83,
+      "eff_tok_s": 72.63,
+      "tool_calls": [
+        "write"
+      ]
+    },
+    {
+      "turn": 26,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 22528,
+      "completion_tokens": 70,
+      "elapsed_s": 1.59,
+      "eff_tok_s": 44.01,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 27,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 22615,
+      "completion_tokens": 65,
+      "elapsed_s": 1.44,
+      "eff_tok_s": 45.14,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 28,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 22761,
+      "completion_tokens": 25,
+      "elapsed_s": 1.13,
+      "eff_tok_s": 22.16,
+      "tool_calls": [
+        "read"
+      ]
+    },
+    {
+      "turn": 29,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 24844,
+      "completion_tokens": 588,
+      "elapsed_s": 11.36,
+      "eff_tok_s": 51.74,
+      "tool_calls": [
+        "edit"
+      ]
+    },
+    {
+      "turn": 30,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 25449,
+      "completion_tokens": 145,
+      "elapsed_s": 2.32,
+      "eff_tok_s": 62.52,
+      "tool_calls": [
+        "edit"
+      ]
+    },
+    {
+      "turn": 31,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 25612,
+      "completion_tokens": 55,
+      "elapsed_s": 1.01,
+      "eff_tok_s": 54.49,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 32,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 26233,
+      "completion_tokens": 78,
+      "elapsed_s": 3.12,
+      "eff_tok_s": 25.0,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 33,
+      "finish_reason": "tool_calls",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 26328,
+      "completion_tokens": 67,
+      "elapsed_s": 1.4,
+      "eff_tok_s": 47.87,
+      "tool_calls": [
+        "bash"
+      ]
+    },
+    {
+      "turn": 34,
+      "finish_reason": "stop",
+      "guardrail_status": "PASS",
+      "prompt_tokens": 26537,
+      "completion_tokens": 542,
+      "elapsed_s": 11.41,
+      "eff_tok_s": 47.52,
+      "tool_calls": []
+    }
+  ],
+  "verify_returncode": 0,
+  "build_returncode": 1,
+  "verify_output": "=== RUN   TestHealth\n--- PASS: TestHealth (0.00s)\n=== RUN   TestDocs\n--- PASS: TestDocs (0.00s)\n=== RUN   TestAuth_MissingKey\n--- PASS: TestAuth_MissingKey (0.00s)\n=== RUN   TestAuth_InvalidKey\n--- PASS: TestAuth_InvalidKey (0.00s)\n=== RUN   TestProjects_CRUD\n--- PASS: TestProjects_CRUD (0.00s)\n=== RUN   TestProjects_Validation\n--- PASS: TestProjects_Validation (0.00s)\n=== RUN   TestProjects_DuplicateKey\n--- PASS: TestProjects_DuplicateKey (0.00s)\n=== RUN   TestProjects_Stats\n--- PASS: TestProjects_Stats (0.00s)\n=== RUN   TestIssues_CRUD\n--- PASS: TestIssues_CRUD (0.00s)\n=== RUN   TestIssues_Filtering\n--- PASS: TestIssues_Filtering (0.00s)\n=== RUN   TestIssues_Validation\n--- PASS: TestIssues_Validation (0.00s)\n=== RUN   TestComments_CRUD\n--- PASS: TestComments_CRUD (0.00s)\n=== RUN   TestComments_Validation\n--- PASS: TestComments_Validation (0.00s)\n=== RUN   TestSSE_Events\nSSE test passed: received 2 events, first type=issue.created\n--- PASS: TestSSE_Events (0.11s)\n=== RUN   TestStore_ProjectCRUD\n--- PASS: TestStore_ProjectCRUD (0.00s)\n=== RUN   TestStore_IssueCRUD\n--- PASS: TestStore_IssueCRUD (0.00s)\n=== RUN   TestStore_IssueFiltering\n--- PASS: TestStore_IssueFiltering (0.00s)\n=== RUN   TestStore_Pagination\n--- PASS: TestStore_Pagination (0.00s)\n=== RUN   TestStore_Stats\n--- PASS: TestStore_Stats (0.00s)\n=== RUN   TestStore_Concurrency\n--- PASS: TestStore_Concurrency (0.00s)\n=== RUN   TestStore_Comments\n--- PASS: TestStore_Comments (0.00s)\n=== RUN   TestStore_Events\n--- PASS: TestStore_Events (0.00s)\nPASS\nok  \tfluxo-trial\t(cached)"
+}

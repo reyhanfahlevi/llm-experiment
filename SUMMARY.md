@@ -68,6 +68,7 @@
 | **Go + `fluxo` Full App + Deep 128K Stress** | `Qwen4-35B-A3B` (`128K` CUDA) | `28 + 12` | **`85,886` tok** | **`71.44 tok/s`** *(15K)* / **`53.3 tok/s`** *(74K)* | `40/40` PASS | 17 Go files (Projects, Issues, Milestones, Webhooks/HMAC, Comments, SSE, Metrics, Export) |
 | **Go + `fluxo` Pure Qwen4 QA + Swagger Refactor** | `Qwen4-35B-A3B` (`128K` CUDA) | `24 + 16 + 16` | `40,751` tok | **`64.64 tok/s`** | `56/56` PASS | Self-fixed Gin wildcard & CSV (**24/25 PASS**); after ungrouping routes for `/docs` Swagger + SSE **PASS** (`20/25`, auth middleware & CSV regressions noted honestly) |
 | **Go + `fluxo` Dark-Mode Web Frontend** | `Qwen4-35B-A3B` (`128K` CUDA) | `14` | `26,638` tok | **`52.66 tok/s`** | `14/14` PASS | Generated `index.html`, `style.css`, `app.js` (`15.3K` tok), mounted at `/ui/`, `go build` **PASS**, **5/5** live HTTP `200` |
+| **Heretic-v3 128K Go + `fluxo` + Real `pi` CLI (`v0.73.1`)** | `Qwen4-35B-A3B-Heretic-v3` (`128K` CUDA) | `28 + 34` + `pi` (`2m56s`) | `26,537` tok | **`73.78 tok/s`** *(spec accept **92.6–95.2%**)* | `100%` PASS | **22 / 22 `go test` PASS** + **Dark-Mode FE** (`/ui/`, `ReadableStream` SSE) + `go build` PASS |
 | **Heretic-v3 Production Session (Pi + 9Router)** | `Qwen4-35B-A3B-Heretic-v3` (`64K` CUDA) | `607` reqs | `64,070` tok | **`87.4 tok/s`** | — | **67.8–74.1 tok/s** avg across `378,933` generated tokens, zero loops with `-AntiLoop` |
 
 ---

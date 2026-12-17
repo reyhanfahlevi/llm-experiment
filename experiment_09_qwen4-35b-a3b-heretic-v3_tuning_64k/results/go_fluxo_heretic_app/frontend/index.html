@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluxo Issue Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="topbar-left">
+      <h1>Fluxo Tracker</h1>
+      <a href="/docs" target="_blank" class="docs-link">Swagger Docs ↗</a>
+    </div>
+    <div class="topbar-right">
+      <label for="api-key-select">API Key:</label>
+      <select id="api-key-select">
+        <option value="dev-admin-key">Admin (dev-admin-key)</option>
+        <option value="dev-user-key">Member (dev-user-key)</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="layout">
+    <!-- Sidebar: Projects -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <h2>Projects</h2>
+        <button id="btn-new-project" class="btn btn-sm">+ New</button>
+      </div>
+      <ul id="project-list"></ul>
+    </aside>
+
+    <!-- Main Panel -->
+    <section id="main-panel">
+      <!-- Project Detail / Create Issue -->
+      <div id="project-detail" class="hidden">
+        <div class="project-header">
+          <div>
+            <h2 id="project-title"></h2>
+            <p id="project-desc" class="muted"></p>
+          </div>
+          <button id="btn-delete-project" class="btn btn-danger btn-sm">Delete Project</button>
+        </div>
+
+        <!-- Issue Filters -->
+        <div id="issue-filters">
+          <select id="filter-status">
+            <option value="">All Statuses</option>
+            <option value="open">Open</option>
+            <option value="in_progress">In Progress</option>
+            <option value="review">Review</option>
+            <option value="done">Done</option>
+          </select>
+          <select id="filter-priority">
+            <option value="">All Priorities</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+            <option value="critical">Critical</option>
+          </select>
+          <input type="text" id="filter-search" placeholder="Search issues…">
+          <button id="btn-new-issue" class="btn btn-sm">+ New Issue</button>
+        </div>
+
+        <!-- Issue List -->
+        <div id="issue-list"></div>
+      </div>
+
+      <div id="no-project-selected">
+        <p class="muted">Select a project from the sidebar or create one to get started.</p>
+      </div>
+    </section>
+
+    <!-- Activity Feed -->
+    <aside id="activity-panel">
+      <h2>Activity Feed</h2>
+      <div id="activity-feed"></div>
+    </aside>
+  </main>
+
+  <!-- Modal: Create Project -->
+  <div id="modal-project" class="modal-overlay hidden">
+    <div class="modal">
+      <h3>Create Project</h3>
+      <form id="form-project">
+        <label>Key <input type="text" name="key" required minlength="2" maxlength="10" placeholder="e.g. WEB"></label>
+        <label>Name <input type="text" name="name" required placeholder="Project name"></label>
+        <label>Description <textarea name="description" rows="3" placeholder="Optional description"></textarea></label>
+        <div class="modal-actions">
+          <button type="button" class="btn" id="cancel-project">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Create Issue -->
+  <div id="modal-issue" class="modal-overlay hidden">
+    <div class="modal">
+      <h3>Create Issue</h3>
+      <form id="form-issue">
+        <label>Title <input type="text" name="title" required placeholder="Issue title"></label>
+        <label>Description <textarea name="description" rows="3" placeholder="Optional description"></textarea></label>
+        <label>Priority
+          <select name="priority" required>
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+            <option value="critical">Critical</option>
+          </select>
+        </label>
+        <label>Assignee <input type="text" name="assignee" placeholder="Optional assignee"></label>
+        <label>Labels <input type="text" name="labels" placeholder="comma-separated"></label>
+        <div class="modal-actions">
+          <button type="button" class="btn" id="cancel-issue">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Issue Detail / Comments -->
+  <div id="modal-issue-detail" class="modal-overlay hidden">
+    <div class="modal modal-lg">
+      <div class="modal-header">
+        <h3 id="detail-title"></h3>
+        <button type="button" class="btn btn-sm" id="close-detail">✕</button>
+      </div>
+      <div id="detail-body">
+        <p id="detail-desc" class="muted"></p>
+        <div class="detail-meta">
+          <span id="detail-status" class="badge"></span>
+          <span id="detail-priority" class="badge"></span>
+          <span id="detail-assignee" class="muted"></span>
+        </div>
+        <div class="detail-status-controls">
+          <label>Status:
+            <select id="detail-status-select">
+              <option value="open">Open</option>
+              <option value="in_progress">In Progress</option>
+              <option value="review">Review</option>
+              <option value="done">Done</option>
+            </select>
+          </label>
+          <button id="btn-update-status" class="btn btn-sm">Update</button>
+          <button id="btn-delete-issue" class="btn btn-danger btn-sm">Delete Issue</button>
+        </div>
+        <hr>
+        <h4>Comments</h4>
+        <div id="comments-list"></div>
+        <form id="form-comment">
+          <textarea name="body" rows="2" required placeholder="Write a comment…"></textarea>
+          <button type="submit" class="btn btn-primary btn-sm">Post Comment</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

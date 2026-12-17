@@ -1,0 +1,20 @@
+{
+  "providers": {
+    "local-heretic": {
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "api": "openai-completions",
+      "apiKey": "local-dev",
+      "models": [
+        {
+          "id": "heavy-35b",
+          "name": "Qwen4-35B-A3B-Heretic-v3-128K (via llm-router guardrail)",
+          "reasoning": false,
+          "input": ["text"],
+          "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 },
+          "contextWindow": 131072,
+          "maxTokens": 16384
+        }
+      ]
+    }
+  }
+}
