@@ -1,5 +1,14 @@
 # Experiment 08 — Autonomous Agentic App Creation & QA (`Qwen4-35B-A3B` CUDA `64K` & `128K`)
 
+## Machine & Environment Specs
+- **Host / OS**: Windows 11 (x86_64)
+- **CPU**: AMD Ryzen 5 7600 (6C/12T, AM5)
+- **GPU**: NVIDIA GeForce RTX 4060 (8,188 MiB VRAM, sm_89, Driver 610.88, CUDA 13.3)
+- **RAM**: 32 GB DDR5-6200 MT/s (OC from 6000 MT/s, memtest stable, UCLK=MCLK 1:1)
+- **NVIDIA Sysmem Fallback**: Prefer No Sysmem Fallback
+- **Model Storage**: Local NVMe SSD (D:\LLM / D:\Project\llm-experiments\models)
+
+## Experiment Config & Summary
 - **Model**: `Qwen4-35B-A3B-UD-IQ4_XS` + `mtp-Qwen4-35B-A3B-Q4_K_M` via `llm-router` (`GUARDRAIL_MODE=block`) → `RustingStrata v1.7.0` CUDA (`--ctx 131072 --kv q4 --mtp 2 --anti-loop`)
 - **Objective**: Test end-to-end autonomous coding (`write`, `read`, `edit`, `bash`) creating real runnable applications, unit/E2E QA test suites, and a web frontend from scratch.
 

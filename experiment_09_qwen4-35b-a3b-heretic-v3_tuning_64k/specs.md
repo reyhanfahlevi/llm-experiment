@@ -1,5 +1,14 @@
 # Experiment 09 — `Qwen4-35B-A3B-Uncensored-Heretic-v3` CUDA 64K Tuning & Agentic Production
 
+## Machine & Environment Specs
+- **Host / OS**: Windows 11 (x86_64)
+- **CPU**: AMD Ryzen 5 7600 (6C/12T, AM5)
+- **GPU**: NVIDIA GeForce RTX 4060 (8,188 MiB VRAM, sm_89, Driver 610.88, CUDA 13.3)
+- **RAM**: 32 GB DDR5-6200 MT/s (OC from 6000 MT/s, memtest stable, UCLK=MCLK 1:1)
+- **NVIDIA Sysmem Fallback**: Prefer No Sysmem Fallback
+- **Model Storage**: Local NVMe SSD (D:\LLM / D:\Project\llm-experiments\models)
+
+## Experiment Config & Summary
 - **Model**: `OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF` (`UD-IQ4_XS`, 2-part split: `19.11 GiB` shard 1 + `10.73 GiB` shard 2 hardlinked to Unsloth) + `mtp-Qwen4-35B-A3B-Q4_K_M.gguf` (`1.20 GiB`)
 - **Engine**: `RustingStrata v1.7.0` CUDA (`sm_89`, NVRTC 12.9)
 - **Production Config**: `.\use-profile-qwen4.ps1 -Profile default -Mode longctx64 -Backend cuda -Mtp 2 -Lan -Heretic -AntiLoop`

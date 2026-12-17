@@ -1,5 +1,14 @@
 # Experiment 07 — `Qwen4-35B-A3B` Tuning, `lm-eval`, & 64K CUDA NIAH (`q4` vs `q8`)
 
+## Machine & Environment Specs
+- **Host / OS**: Windows 11 (x86_64)
+- **CPU**: AMD Ryzen 5 7600 (6C/12T, AM5)
+- **GPU**: NVIDIA GeForce RTX 4060 (8,188 MiB VRAM, sm_89, Driver 610.88, CUDA 13.3)
+- **RAM**: 32 GB DDR5-6200 MT/s (OC from 6000 MT/s, memtest stable, UCLK=MCLK 1:1)
+- **NVIDIA Sysmem Fallback**: Prefer No Sysmem Fallback
+- **Model Storage**: Local NVMe SSD (D:\LLM / D:\Project\llm-experiments\models)
+
+## Experiment Config & Summary
 - **Model**: `Qwen4-35B-A3B-UD-IQ4_XS` (`29.83 GiB`, 2-part split) + `mtp-Qwen4-35B-A3B-Q4_K_M.gguf` (`1.20 GiB`)
 - **Engine**: `RustingStrata v1.7.0` (CUDA `sm_89` NVRTC 12.9 + Vulkan) & `llama.cpp b12973`
 - **Objective**: Tune MTP (`mtp=2`), 41-layer domain expert profiles, Anti-Loop sampling, EleutherAI `lm-eval` (`gsm8k`, `ifeval`), and 64K NIAH (`47,298` prompt tokens) comparing `kv=q4` vs `kv=q8`.
